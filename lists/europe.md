@@ -1,4 +1,4 @@
-# 🇪🇺 Europe: 315 open new-grad, entry-level and junior roles
+# 🇪🇺 Europe: 321 open new-grad, entry-level and junior roles
 
 Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 
@@ -74,6 +74,13 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Strategy Consulting Apprentice - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233694003) | 🛠️ Apprentice/trainee | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Technology Graduate Program - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233691003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Venture Graduate - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233688003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Finance - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233758003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Management - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233757003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Operations - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233756003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Product - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233755003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Junior Executive - ComparaJa](https://job-boards.greenhouse.io/comparaja/jobs/8233735003) | Entry-level | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Junior Executive - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233754003) | Entry-level | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [MBA Graduate Program - ComparaJa](https://job-boards.greenhouse.io/comparaja/jobs/8233729003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [SEM Junior Specialist](https://job-boards.greenhouse.io/wppmedia/jobs/5508564008) | Entry-level | Warsaw, Poland +1 |  | 17d |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/48c16e47-b7b6-4ce0-9f53-9023d471defe) | Entry-level | Germany - Berlin +1 |  | 17d |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/a4dfe0a4-c2ef-419e-8e31-45410743ce9d) | Entry-level | Spain - Barcelona +1 |  | 17d |
@@ -187,7 +194,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [CarOnSale](https://job-boards.greenhouse.io/caronsale) | [Junior Business Automation Manager – Schwerpunkt KI & Prozessoptimierung (m/w/d)](https://job-boards.eu.greenhouse.io/caronsale/jobs/5010926101) | Entry-level | Berlin, Germany +1 |  | 2mo |
 | [Alan](https://jobs.ashbyhq.com/alan) | [Security Engineer Junior - GRC](https://jobs.ashbyhq.com/alan/41224533-6e1c-45a5-9c18-7b1c3104c92d) | Entry-level | Anywhere in France +1 |  | 2mo |
 | [Options Technology](https://jobs.ashbyhq.com/options-it) | [Options Graduate & Placement Programme](https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75) | 🎓 New grad | Belfast, Northern Ireland +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | 🎓 New grad | Amsterdam, North Holland, Netherlands; London +4 |  | 2mo |
 | [Adaptyv](https://jobs.ashbyhq.com/adaptyv) | [Mechanical / Mechatronics Engineer (Early Career), Hardware](https://jobs.ashbyhq.com/adaptyv/3cc2c8ea-7973-46a8-8f6c-a8ec461437e1) | 🎓 New grad | Lausanne +1 |  | 2mo |
 | [G-P](https://job-boards.greenhouse.io/globalizationpartners) | [AI Engineer I](https://job-boards.greenhouse.io/globalizationpartners/jobs/8034410003) | Entry-level | Ireland (Remote-First) +1 |  | 2mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Entry-Level Clinical Data Technology Consulting](https://jobs.lever.co/veeva/4d69a90b-fff2-419c-9ae0-938226dca26c) | Entry-level | Spain - Barcelona +1 |  | 2mo |
@@ -231,7 +237,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Fever](https://job-boards.greenhouse.io/feverup) | [Junior Partner Associate](https://job-boards.eu.greenhouse.io/feverup/jobs/4969160101) | Entry-level | Amsterdam |  | 3mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Technical Consultant - Entry-Level Consulting](https://jobs.lever.co/veeva/5bfdcc48-ca36-4a7f-b99d-c14dd1453c0a) | Entry-level | Poland - Wroclaw +1 |  | 3mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Technical Consultant - Entry-Level Consulting](https://jobs.lever.co/veeva/4ea9851b-cc73-4bea-a1ce-ae0f83f088b9) | Entry-level | Poland - Cracow +1 |  | 3mo |
-| [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Junior Electronic Trading Support Engineer](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7900186) | Entry-level | Austin, TX, United States; Chicago, Illinois, |  | 3mo |
+| [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Junior Electronic Trading Support Engineer](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7900186) | Entry-level | Austin, TX, United States; Chicago, Illinois, +5 |  | 3mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881) | 🎓 New grad | Dublin +1 |  | 3mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Software Engineer, New Grad - Frontend](https://stripe.com/jobs/search?gh_jid=8130927) | 🎓 New grad | Barcelona +1 |  | 3mo |
 | [Raisin](https://job-boards.greenhouse.io/raisin) | [(Junior) CS Operations Manager - Legal and Complaints (m/f/d)](https://job-boards.eu.greenhouse.io/raisin/jobs/4952241101) | Entry-level | Hamburg |  | 3mo |
@@ -311,8 +317,8 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [finn](https://jobs.lever.co/finn) | [(Junior) Customer Service Agent - Beschwerdemanagement (m/w/d)](https://jobs.lever.co/finn/94f1f382-08c8-4cc2-ae71-8f83de6d1857) | Entry-level | Europe +1 |  | 35mo |
 | [tsmg](https://jobs.lever.co/tsmg) | [Junior Project Coordinator](https://jobs.lever.co/tsmg/e4b0901b-ef4a-4653-b1c4-aa6e583c9cfa) | Entry-level | Paris +1 |  | 38mo |
 | [tsmg](https://jobs.lever.co/tsmg) | [Junior Project Coordinator](https://jobs.lever.co/tsmg/fe185e91-4a7d-43ee-861d-920fb2324808) | Entry-level | Lyon +1 |  | 38mo |
-| [Job Board for MojoRank](https://job-boards.greenhouse.io/mojorank) | [Junior Java Developer (Night shift, remote)](https://job-boards.greenhouse.io/mojorank/jobs/5584608003) | Entry-level | Kraków +1 |  | 45mo |
-| [Job Board for MojoRank](https://job-boards.greenhouse.io/mojorank) | [Junior Java Dev (Remote)](https://job-boards.greenhouse.io/mojorank/jobs/5583199003) | Entry-level | Kraków +1 |  | 45mo |
+| [Job Board for MojoRank](https://job-boards.greenhouse.io/mojorank) | [Junior Java Developer (Night shift, remote)](https://job-boards.greenhouse.io/mojorank/jobs/5584608003) | Entry-level | Kraków |  | 45mo |
+| [Job Board for MojoRank](https://job-boards.greenhouse.io/mojorank) | [Junior Java Dev (Remote)](https://job-boards.greenhouse.io/mojorank/jobs/5583199003) | Entry-level | Kraków |  | 45mo |
 | [Interbrand](https://job-boards.greenhouse.io/interbrand) | [Junior Consultant](https://job-boards.greenhouse.io/interbrand/jobs/4532195) | Entry-level | Madrid |  | 52mo |
 | [LinkedIn Job Wrapping](https://job-boards.greenhouse.io/artefactlinkedin) | [Junior E-Retail - Madrid](https://job-boards.greenhouse.io/artefactlinkedin/jobs/6001223002) | Entry-level | Madrid, Madrid, Spain |  | 58mo |
 | [Leverdemo 8](https://jobs.lever.co/leverdemo-8) | [Engineer 1 - SI - Remote](https://jobs.lever.co/leverdemo-8/844f45c4-6e86-462d-8caa-034b12760b85) | Entry-level | Berlin, Germany +1 |  | 62mo |

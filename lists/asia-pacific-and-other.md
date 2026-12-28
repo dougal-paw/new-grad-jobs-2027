@@ -1,4 +1,4 @@
-# 🌏 Asia-Pacific, Middle East and other: 137 open new-grad, entry-level and junior roles
+# 🌏 Asia-Pacific, Middle East and other: 138 open new-grad, entry-level and junior roles
 
 Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 
@@ -10,7 +10,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [gohighlevel](https://jobs.lever.co/gohighlevel) | [Customer Support Representative I](https://jobs.lever.co/gohighlevel/e738ad7a-4d1c-4207-a8d4-e1388128ff9d) | Entry-level | India +1 |  | 🆕 5d |
 | [dnb](https://jobs.lever.co/dnb) | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Entry-level | Hyderabad - India +1 |  | 🆕 6d |
 | [OLIVER - APAC](https://job-boards.greenhouse.io/oliverseapac) | [Junior Project Manager](https://job-boards.greenhouse.io/oliverseapac/jobs/8411019) | Entry-level | Singapore, Singapore +1 |  | 🆕 7d |
-| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, High-Throughput Synthesis](https://job-boards.greenhouse.io/nurix/jobs/8996105002) | Entry-level | Brisbane, California |  | 🆕 7d |
+| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, High-Throughput Synthesis](https://job-boards.greenhouse.io/nurix/jobs/8996105002) | Entry-level | Brisbane, California +1 |  | 🆕 7d |
 | [jobgether](https://jobs.lever.co/jobgether) | [Trainee Security Analyst](https://jobs.lever.co/jobgether/100a3d38-0bff-40e4-b65a-d6ad34fb7e71) | 🛠️ Apprentice/trainee | India +1 |  | 🆕 7d |
 | [New Era Technology](https://job-boards.greenhouse.io/neweratech) | [Entry Level Support Engineer](https://job-boards.greenhouse.io/neweratech/jobs/8989895002) | Entry-level | New Zealand -Kaitiaia +1 |  | 11d |
 | [B2C2](https://job-boards.greenhouse.io/b2c2) | [IT - Junior Technology Support - Tokyo](https://job-boards.eu.greenhouse.io/b2c2/jobs/5083297101) | Entry-level | TOKYO +1 |  | 11d |
@@ -70,9 +70,8 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Connor, Clark & Lunn Financial Group Ltd.](https://job-boards.greenhouse.io/cclfg) | [Apprentice, IT Operations](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4464994009) | 🛠️ Apprentice/trainee | Gurugram, Haryana, India |  | 59d |
 | [Stable Money1](https://jobs.lever.co/stable-money1) | [Finance Trainee (CA Industrial Training)](https://jobs.lever.co/stable-money1/9d1707ee-726c-4126-a513-25eae28daabd) | 🛠️ Apprentice/trainee | Bengaluru +1 |  | 2mo |
 | [protolabs](https://jobs.lever.co/protolabs) | [Junior Sourcing Manager](https://jobs.lever.co/protolabs/81790539-07e3-41ca-b83b-506a5a7b10d8) | Entry-level | Hyderabad +1 |  | 2mo |
-| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, Medicinal Chemistry](https://job-boards.greenhouse.io/nurix/jobs/8910067002) | Entry-level | Brisbane, California, United States |  | 2mo |
+| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, Medicinal Chemistry](https://job-boards.greenhouse.io/nurix/jobs/8910067002) | Entry-level | Brisbane, California, United States +1 |  | 2mo |
 | [Maxima Consulting](https://jobs.ashbyhq.com/maxima-consulting) | [Junior / Mid-Level Talent Sourcer (Global)](https://jobs.ashbyhq.com/maxima-consulting/e8048fa6-d83b-490f-b13a-089261593cfd) | Entry-level | India - Pune +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | 🎓 New grad | Amsterdam, North Holland, Netherlands; London +4 |  | 2mo |
 | [HoYoverse](https://jobs.ashbyhq.com/hoyoverse) | [Test Development Engineer - Entry Level](https://jobs.ashbyhq.com/hoyoverse/68d044cb-57b9-4fee-a4e3-b35ae4b63f94) | Entry-level | Singapore |  | 2mo |
 | [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Fire Protection Graduate](https://job-boards.greenhouse.io/jensenhughes/jobs/5454783008) | 🎓 New grad | Brisbane, Queensland, Australia |  | 2mo |
 | [Nivoda](https://jobs.ashbyhq.com/nivoda) | [Junior CAD Designer (Export Market)](https://jobs.ashbyhq.com/Nivoda/be3f1b59-b69d-480a-adcb-21b23879f614) | Entry-level | Mumbai +1 |  | 2mo |
@@ -82,7 +81,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Showpad](https://job-boards.greenhouse.io/showpad) | [Junior Web Developer](https://job-boards.greenhouse.io/showpad/jobs/8245399) | Entry-level | Pune |  | 2mo |
 | [ZURU](https://jobs.ashbyhq.com/zuru) | [Junior Data & AI Engineer](https://jobs.ashbyhq.com/zuru/8b54d1db-4a13-4ad1-8b8f-9363c5e862cb) | Entry-level | Auckland \| New Zealand +1 |  | 2mo |
 | [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Software Engineer, C++ - Graduate Opportunity](https://www.tower-research.com/open-positions/?gh_jid=8245433) | 🎓 New grad | Hong Kong, Singapore +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Graduate Central Execution Trader](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8862376002) | 🎓 New grad | Singapore |  | 2mo |
 | [loftorbital](https://jobs.lever.co/loftorbital) | [Orbitworks Early Careers Talent Pool 🚀](https://jobs.lever.co/loftorbital/8a38ed2d-48af-4b25-8b57-a75def3f3b70) | 🎓 New grad | Abu Dhabi +1 |  | 3mo |
 | [lalamove](https://jobs.lever.co/lalamove) | [Global Trainee Program 2027 (Hong Kong based)](https://jobs.lever.co/lalamove/abe4f195-9a25-4ffb-85dd-ceb6ea8d6a06) | 🛠️ Apprentice/trainee | Singapore +1 |  | 3mo |
 | [Maincode](https://jobs.ashbyhq.com/maincode) | [Graduate Software Engineer (Melbourne)](https://jobs.ashbyhq.com/maincode/129767f8-4e81-4998-b71b-0807d516ea12) | 🎓 New grad | Melbourne +1 |  | 3mo |
@@ -111,6 +109,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Kaseya](https://job-boards.greenhouse.io/kaseya) | [Software Engineer I](https://www.kaseya.com/careers/jobs/id/6144274004/?gh_jid=6144274004) | Entry-level | Pune, India +1 |  | 4mo |
 | [macquarietechnologygroup](https://jobs.lever.co/macquarietechnologygroup) | [2026 Cloud Networking and Cyber Graduate Program](https://jobs.lever.co/macquarietechnologygroup/d2da8d92-a2e2-4702-95b5-02a06d0eb0f3) | 🎓 New grad | Sydney, NSW 2000 +1 |  | 5mo |
 | [Handshake](https://jobs.ashbyhq.com/handshake) | [Forward Deployed Engineer I](https://jobs.ashbyhq.com/handshake/f632f0c3-0b9c-49a7-984b-de92e18e6d0b) | Entry-level | India |  | 5mo |
+| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Support Analyst I - Level 3 Support](https://job-boards.greenhouse.io/anaplan/jobs/8632408002) | Entry-level | Sydney, Australia +1 |  | 5mo |
 | [tsmg](https://jobs.lever.co/tsmg) | [Software Developer I (Technical Support Specialist I)](https://jobs.lever.co/tsmg/07f5c7da-2cc3-440c-83a1-79264b4a8943) | Entry-level | Hyderabad +1 |  | 5mo |
 | [pattern](https://jobs.lever.co/pattern) | [Junior Digital Marketing Analyst](https://jobs.lever.co/pattern/4d57741e-a8cb-4470-a02d-26aab9569785) | Entry-level | Pune, India +1 |  | 5mo |
 | [mujininc](https://jobs.lever.co/mujininc) | [Manufacturing Operations Trainee](https://jobs.lever.co/mujininc/ab9089dc-3842-4443-b101-fa365a42ccbb) | 🛠️ Apprentice/trainee | Tokyo, Japan (MJHQ) +1 |  | 5mo |
@@ -139,5 +138,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [tsmg](https://jobs.lever.co/tsmg) | [Junior Project Manager (AV)](https://jobs.lever.co/tsmg/b1cde0d3-e32f-446b-9968-7041d6d90ae0) | Entry-level | Melbourne +1 |  | 15mo |
 | [tsmg](https://jobs.lever.co/tsmg) | [Junior Project Manager (AV)](https://jobs.lever.co/tsmg/f255a54e-320a-46cf-a73b-1dbe3760bf5e) | Entry-level | Wellington +1 |  | 15mo |
 | [palantir](https://jobs.lever.co/palantir) | [Software Engineer, New Grad](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) | 🎓 New grad | Singapore, Singapore +1 |  | 27mo |
+| [Dodgshun Medlin](https://job-boards.greenhouse.io/dodgshunmedlin) | [Graduate Agronomist](https://job-boards.greenhouse.io/dodgshunmedlin/jobs/5942350) | 🎓 New grad | Swan Hill +1 |  | 31mo |
+| [Dodgshun Medlin](https://job-boards.greenhouse.io/dodgshunmedlin) | [Graduate Accountant in Agriculture](https://job-boards.greenhouse.io/dodgshunmedlin/jobs/5942586) | 🎓 New grad | Swan Hill +1 |  | 31mo |
 | [ChargePoint](https://job-boards.greenhouse.io/chargepoint) | [Associate Technical Support Engineer (Only BCA/BBA/B.Com/B.Sc/. graduates)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=6567903002) | 🎓 New grad | IN-Karnataka-Bangalore +1 |  | 48mo |
 | [omnidesigntech](https://jobs.lever.co/omnidesigntech) | [Analog/Mixed-Signal IC Design Engineer - New College Graduate Hire](https://jobs.lever.co/omnidesigntech/8e008a89-5fc8-40b2-9ba7-f5a8a9e6297d) | 🎓 New grad | Milpitas +4 |  | 89mo |

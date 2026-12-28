@@ -1,18 +1,18 @@
-# New grad jobs 2027: 4,356 open new-grad, entry-level and junior roles, updated daily
+# New grad jobs 2027: 3,896 open new-grad, entry-level and junior roles, updated daily
 
 Every open **new-grad, graduate-programme, entry-level and junior** role on **8,239 employer job boards** (Greenhouse, Ashby and Lever), read straight from each employer's public job board every day. No sign-up, no reposts, no expired listings: if it's here, it was open this morning. Looking for internships instead? See [internships-2027](https://github.com/dougal-paw/internships-2027).
 
-- **1,558** 🎓 new-grad / graduate-programme roles · **2,426** entry-level and junior roles · **372** apprenticeships and trainee roles
-- **248** posted in the last 7 days (🆕)
+- **1,093** 🎓 new-grad / graduate-programme roles · **2,443** entry-level and junior roles · **360** apprenticeships and trainee roles
+- **249** posted in the last 7 days (🆕)
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas (18 roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
-- Updated 2026-12-28 11:02 UTC. Data: [jobs.csv](jobs.csv) / [jobs.json](jobs.json) (CC BY 4.0).
+- Updated 2026-12-28 11:56 UTC. Data: [jobs.csv](jobs.csv) / [jobs.json](jobs.json) (CC BY 4.0).
 
-**Jump to:** [🎓 New grad & graduate programmes](#new-grad) (1,558) · [🇺🇸 United States](#united-states) (2,592) · [🇨🇦 Canada](#canada) (93) · [🇬🇧 United Kingdom](#united-kingdom) (284) · [🇪🇺 Europe](#europe) (315) · [🌏 Asia-Pacific, Middle East and other](#asia-pacific-and-other) (137) · [🌐 Remote or location not parsed](#remote-or-unlisted) (999)
+**Jump to:** [🎓 New grad & graduate programmes](#new-grad) (1,093) · [🇺🇸 United States](#united-states) (2,582) · [🇨🇦 Canada](#canada) (86) · [🇬🇧 United Kingdom](#united-kingdom) (283) · [🇪🇺 Europe](#europe) (321) · [🌏 Asia-Pacific, Middle East and other](#asia-pacific-and-other) (138) · [🌐 Remote or location not parsed](#remote-or-unlisted) (541)
 
 <a id="new-grad"></a>
 ## 🎓 New grad & graduate programmes (all regions)
 
-Roles whose title says new grad, graduate, university/college grad, campus or early careers. Newest 200 of 1,558; the region lists below include them all.
+Roles whose title says new grad, graduate, university/college grad, campus or early careers. Newest 200 of 1,093; the region lists below include them all.
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -29,13 +29,13 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [XYZ Reality](https://jobs.ashbyhq.com/xyz-reality) | [Graduate Site Engineer - Sines, Portugal](https://jobs.ashbyhq.com/xyz-reality/5a15556b-7990-4e57-9b9d-a437248d49e1) | 🎓 New grad | Sines, Portugal +1 |  | 🆕 6d |
 | [Meow](https://jobs.ashbyhq.com/meow) | [Software Engineer - December 2026 Graduates](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f) | 🎓 New grad | New York City +1 | ❌ No | 🆕 7d |
 | [Formlabs](https://job-boards.greenhouse.io/formlabs) | [Product Engineer, Early Career (Budapest, HU)](https://careers.formlabs.com/job/8506212/apply/?gh_jid=8506212) | 🎓 New grad | Budapest, Hungary +1 |  | 🆕 7d |
-| [ASM](https://job-boards.greenhouse.io/asm) | [Field Service Engineer(New graduates/Pyeongtaek)](https://www.asm.com/open-vacancies/?gh_jid=5082304101) | 🎓 New grad | South Korea > Pyeongtaek |  | 🆕 7d |
+| [ASM](https://job-boards.greenhouse.io/asm) | [Field Service Engineer(New graduates/Pyeongtaek)](https://www.asm.com/open-vacancies/?gh_jid=5082304101) | 🎓 New grad | South Korea > Pyeongtaek +1 |  | 🆕 7d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Graphic Designer（Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4473645009) | 🎓 New grad | Kuala Lumpur +1 |  | 8d |
 | [palantir](https://jobs.lever.co/palantir) | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | 🎓 New grad | Warsaw, Poland +1 |  | 10d |
 | [One Medical](https://job-boards.greenhouse.io/onemedical) | [Early Career - Family Medicine Physician - 4 days in clinic, 1 day remote](http://www.onemedical.com/careers/all-departments/8502512?gh_jid=8502512) | 🎓 New grad | Columbus, OH +1 |  | 10d |
 | [One Medical](https://job-boards.greenhouse.io/onemedical) | [Early Career - Family Medicine Physician - 4 days in clinic, 1 day remote](http://www.onemedical.com/careers/all-departments/8501631?gh_jid=8501631) | 🎓 New grad | Avon, OH +1 |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation and Characterization Engineer](https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation Engineer](https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
-| [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://job-boards.greenhouse.io/canonical/jobs/8456286) | 🎓 New grad | Home based - Worldwide +1 |  | 10d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Licensed Practical Nurse - New Grad LPN](https://jobs.bayada.com/en/jobs?gh_jid=8993201002) | 🎓 New grad | Voorhees, NJ 08043 \| 39.84875245 \| -74.9656 +2 |  | 10d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [LPN New Graduate Program \| Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8992795002) | 🎓 New grad | Winston Salem, NC 27127 \| 36.032619737 \| -8 +2 |  | 10d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [LPN New Graduate Residency \| Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8992796002) | 🎓 New grad | Greensboro, NC 27402 \| 36.073346 \| -79.7834 +2 |  | 10d |
@@ -66,6 +66,8 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [Roblox](https://job-boards.greenhouse.io/roblox) | [[2027] Machine Learning Engineer, Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | 🎓 New grad | San Mateo, CA, United States |  | 13d |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | [[2027] Security Software Engineer, Early Career](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | 🎓 New grad | San Mateo, CA, United States |  | 13d |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | [[2027] Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | 🎓 New grad | Vancouver, British Columbia, Canada |  | 13d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4537260009) | 🎓 New grad | KL Eco City Kuala Lumpur +1 |  | 13d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4537262009) | 🎓 New grad | KL Eco City +1 |  | 13d |
 | [Quantum](https://jobs.ashbyhq.com/quantum) | [Graduate Digital Designer](https://jobs.ashbyhq.com/quantum/54da54ab-7083-4d99-9aca-07c98d2ad068) | 🎓 New grad | London +1 |  | 13d |
 | [Cowboy Space Corp.](https://jobs.ashbyhq.com/cowboyspace) | [Turbomachinery Engineer - Early Career](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48) | 🎓 New grad | Kent, Washington +1 |  | 13d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Product Test Engineer](https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467) | 🎓 New grad | Edinburgh, Scotland +1 |  | 13d |
@@ -81,6 +83,11 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [MBA Graduate Program - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233698003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Technology Graduate Program - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233691003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Venture Graduate - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233688003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Finance - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233758003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Management - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233757003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Operations - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233756003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Product - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233755003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [MBA Graduate Program - ComparaJa](https://job-boards.greenhouse.io/comparaja/jobs/8233729003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [SpaceX](https://job-boards.greenhouse.io/spacex) | [New Graduate Software Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) | 🎓 New grad | Hawthorne, CA +1 |  | 17d |
 | [Netic](https://jobs.ashbyhq.com/netic) | [Software Engineer, Product (New Grad)](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) | 🎓 New grad | San Francisco +1 |  | 17d |
 | [Netic](https://jobs.ashbyhq.com/netic) | [Forward Deployed Engineer (New Grad)](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717) | 🎓 New grad | San Francisco +1 |  | 17d |
@@ -93,7 +100,7 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [New Grad Physical Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983707002) | 🎓 New grad | Gaithersburg, MD 20877 \| 39.143095973 \| -77 +2 |  | 17d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist - New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983856002) | 🎓 New grad | Roxboro, NC 27573 \| 36.397842093 \| -78.9802 +2 |  | 17d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983872002) | 🎓 New grad | Laurinburg, NC 28352 \| 34.761154769 \| -79.4 +2 |  | 17d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983863002) | 🎓 New grad | Rocky Mount, NC 27801 \| 35.925054609 \| -77. +2 |  | 17d |
+| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983863002) | 🎓 New grad | Rocky Mount, NC 27801 \| 35.925054609 \| -77. |  | 17d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist,- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983850002) | 🎓 New grad | Fayetteville, NC 28302 \| 35.055478 \| -78.87 +2 |  | 17d |
 | [ATOMS](https://job-boards.greenhouse.io/cssmerge) | [AI Researcher - New Grad (BS/MS)](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002) | 🎓 New grad | San Francisco, CA +1 |  | 17d |
 | [ATOMS](https://job-boards.greenhouse.io/cssmerge) | [AI Researcher - New Grad (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) | 🎓 New grad | San Francisco, CA +1 |  | 17d |
@@ -132,7 +139,6 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [New Graduate Residency for Private Duty Nursing](https://jobs.bayada.com/en/jobs?gh_jid=8976861002) | 🎓 New grad | Creve Coeur, MO 63141 \| 38.664963269 \| -90. +2 |  | 20d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Nurse Residency Program - RN Grads](https://jobs.bayada.com/en/jobs?gh_jid=8977282002) | 🎓 New grad | Newark, DE 19711 \| 39.701915513 \| -75.73717 +2 |  | 20d |
 | [Aspire Dental](https://job-boards.greenhouse.io/aspiredental) | [Full-Time Dental Hygienist – Regina, Saskatchewan \| New Grads Welcome Regina](https://job-boards.greenhouse.io/aspiredental/jobs/5320697007) | 🎓 New grad | Regina +1 |  | 20d |
-| [Valar Atomics](https://job-boards.greenhouse.io/valaratomics) | [Nuclear Engineer/Analyst - Graduate](https://job-boards.greenhouse.io/valaratomics/jobs/4534647009) | 🎓 New grad | Torrance, California, United States |  | 21d |
 | [SpaceX](https://job-boards.greenhouse.io/spacex) | [New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) | 🎓 New grad | Bastrop, TX +1 |  | 21d |
 | [SpaceX](https://job-boards.greenhouse.io/spacex) | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) | 🎓 New grad | Bastrop, TX +1 |  | 21d |
 | [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Fire Engineer Graduate](https://job-boards.greenhouse.io/jensenhughes/jobs/5503583008) | 🎓 New grad | Sydney, New South Wales, Australia |  | 22d |
@@ -144,6 +150,7 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [New Grad Physical Therapist, PT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8972197002) | 🎓 New grad | Wilmington, DE 19801 \| 39.739922845 \| -75.5 +2 |  | 24d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Registered Nurse, New Graduate RN](https://jobs.bayada.com/en/jobs?gh_jid=8972416002) | 🎓 New grad | Charlotte, NC 28205 \| 35.221950787 \| -80.79 +2 |  | 24d |
 | [Astro Mechanica](https://jobs.ashbyhq.com/astro-mechanica) | [Airframe Build Engineer (Early Career)](https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a) | 🎓 New grad | San Francisco +1 |  | 24d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://job-boards.greenhouse.io/reolink/jobs/4530201009) | 🎓 New grad | KL Eco City +1 |  | 26d |
 | [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Fund Accountant - Graduate Opportunities](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4733296006) | 🎓 New grad | Poland |  | 26d |
 | [GLC Advisors & Co., LLC](https://job-boards.greenhouse.io/glcadvisors) | [Class of 2027 Full Time Analyst](https://job-boards.greenhouse.io/glcadvisors/jobs/5314911007) | 🎓 New grad | Los Angeles, CA +1 |  | 26d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Physical Therapist - New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8969439002) | 🎓 New grad | Sierra Vista, AZ 85635 \| 31.549748422 \| -11 +2 |  | 26d |
@@ -209,20 +216,13 @@ Roles whose title says new grad, graduate, university/college grad, campus or ea
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963963002) | 🎓 New grad | Easton, PA 18040 \| 40.726366641 \| -75.22427 +2 |  | 31d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963984002) | 🎓 New grad | Meadville, PA 16335 \| 41.636780096 \| -80.15 +2 |  | 31d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963983002) | 🎓 New grad | Oil City, PA 16301 \| 41.432348763 \| -79.694 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963982002) | 🎓 New grad | Erie, PA 16501 \| 42.127054399 \| -80.0844373 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963976002) | 🎓 New grad | Clarks Summit, PA 18411 \| 41.487370958 \| -7 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964046002) | 🎓 New grad | Broomall, PA 19008 \| 39.975111167 \| -75.360 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964011002) | 🎓 New grad | Lancaster, PA 17601 \| 40.074127395 \| -76.32 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963985002) | 🎓 New grad | North East, PA 16428 \| 42.201904502 \| -79.8 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964012002) | 🎓 New grad | York, PA 17315 \| 40.004975273 \| -76.8476627 +2 |  | 31d |
-| [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963977002) | 🎓 New grad | Scranton, PA 18501 \| 41.408544 \| -75.663059 +2 |  | 31d |
 
 <a id="united-states"></a>
 ## 🇺🇸 United States
 
-Newest 100 of 2,592.
+Newest 100 of 2,582.
 
-**[See all 2,592 United States roles →](lists/united-states.md)**
+**[See all 2,582 United States roles →](lists/united-states.md)**
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -250,7 +250,6 @@ Newest 100 of 2,592.
 | [aogarciaagency](https://jobs.lever.co/aogarciaagency) | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ec46e57f-bc22-469e-b062-35e44f734b50) | 🛠️ Apprentice/trainee | North Bennington, Vermont +1 |  | 🆕 3d |
 | [YQN](https://job-boards.greenhouse.io/yqn) | [Supply Chain Management Trainee - Savannah GA](https://job-boards.greenhouse.io/yqn/jobs/4568790009) | 🛠️ Apprentice/trainee | Pooler, Georgia, United States, Buford, Georg +2 | ✅ Yes | 🆕 4d |
 | [Voyager Technologies, Inc.](https://job-boards.greenhouse.io/voyagertechnologiesinc) | [Cable Harness Engineer I](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009) | Entry-level | Pittsburgh, PA +1 |  | 🆕 4d |
-| [LOTTE BIOLOGICS USA, LLC](https://job-boards.greenhouse.io/lottebiologicsusallc) | [Bioprocess Associate I (Upstream) - Nights (Green)](https://job-boards.greenhouse.io/lottebiologicsusallc/jobs/5516206008) | Entry-level | Syracuse, NY +1 |  | 🆕 4d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Entry Level - PCA Caring for Seniors - Personal Care Aide](https://jobs.bayada.com/en/jobs?gh_jid=8983937002) | Entry-level | Bourne, MA 02532 \| 41.746337808 \| -70.60637 +2 |  | 🆕 4d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [New Grad LPN - Nurse Residency in Minneapolis](https://jobs.bayada.com/en/jobs?gh_jid=8999668002) | 🎓 New grad | Minneapolis, MN 55401 \| 44.984365773 \| -93. +2 |  | 🆕 4d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [New Graduate LPN \| Nurse Residency Program \| St. Paul](https://jobs.bayada.com/en/jobs?gh_jid=8999669002) | 🎓 New grad | Saint Paul, MN 55102 \| 44.937876596 \| -93.1 +2 |  | 🆕 4d |
@@ -302,8 +301,10 @@ Newest 100 of 2,592.
 | [Tellos, Inc.](https://jobs.ashbyhq.com/tellos) | [Entry-Level Autism Therapist](https://jobs.ashbyhq.com/tellos/914dcb77-ff18-47eb-8a1f-f5f6b77b88bf) | Entry-level | Richlands, NC +1 |  | 🆕 6d |
 | [Renuity](https://jobs.ashbyhq.com/renuity) | [Entry Level Sales Representative - Portsmouth, NH](https://jobs.ashbyhq.com/renuity/48982030-0c8d-4be4-9515-f60fae5ec973) | Entry-level | Portsmouth, NH +1 |  | 🆕 6d |
 | [Ohalo](https://job-boards.greenhouse.io/ohalogenetics) | [Research Associate I, Genotyping](https://job-boards.greenhouse.io/ohalogenetics/jobs/4766714005) | Entry-level | South San Francisco +1 | ❌ No | 🆕 6d |
+| [Morgan & Morgan, P.A.](https://job-boards.greenhouse.io/morganmorganjobsapplynow) | [Presuit Secretary (Entry Level)](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6304730004) | Entry-level | Manhattan, New York, United States |  | 🆕 6d |
 | [LPA, Inc.](https://jobs.ashbyhq.com/lpadesignstudios) | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/2f62f49d-ee73-4762-9035-8187f11e39a0) | Entry-level | San Jose, CA +1 |  | 🆕 6d |
 | [LPA, Inc.](https://jobs.ashbyhq.com/lpadesignstudios) | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/082f71b3-0533-4538-8d49-baa3b2b42514) | Entry-level | San Diego, CA +1 |  | 🆕 6d |
+| [Loenbro](https://job-boards.greenhouse.io/loenbro) | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4562987009) | 🛠️ Apprentice/trainee | Wilmer, TX |  | 🆕 6d |
 | [Langan Engineering & Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc) | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4558356009) | Entry-level | St. Petersburg, Florida, United States; Tampa +1 |  | 🆕 6d |
 | [Langan Engineering & Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc) | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4557975009) | Entry-level | New Haven, Connecticut, United States |  | 🆕 6d |
 | [Knight’s Companies Inc.](https://job-boards.greenhouse.io/knightscompaniesinc) | [Diesel Technician I](https://job-boards.greenhouse.io/knightscompaniesinc/jobs/4559925009) | Entry-level | Columbia, SC +1 |  | 🆕 6d |
@@ -325,14 +326,13 @@ Newest 100 of 2,592.
 | [CloudKitchens](https://job-boards.greenhouse.io/css) | [Maintenance Technician I](https://job-boards.greenhouse.io/css/jobs/8997782002) | Entry-level | New York, NY +1 |  | 🆕 6d |
 | [Carvana](https://job-boards.greenhouse.io/carvana) | [Asset Protection & Safety Associate I - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8510059) | Entry-level | Las Vegas, NV +1 | ❌ No | 🆕 6d |
 | [Carvana](https://job-boards.greenhouse.io/carvana) | [Automotive Detailer / Lot Attendant - Entry Level](https://www.carvana.com/careers/apply?gh_jid=8510189) | Entry-level | Portland, OR +1 | ❌ No | 🆕 6d |
-| [Carvana](https://job-boards.greenhouse.io/carvana) | [Entry-Level Auto Body Tech - 2nd Shift Mon to Thurs](https://www.carvana.com/careers/apply?gh_jid=8509731) | Entry-level | Trenton, OH +1 | ❌ No | 🆕 6d |
 
-**[See all 2,592 United States roles →](lists/united-states.md)**
+**[See all 2,582 United States roles →](lists/united-states.md)**
 
 <a id="canada"></a>
 ## 🇨🇦 Canada
 
-Newest 93 of 93.
+Newest 86 of 86.
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -340,14 +340,13 @@ Newest 93 of 93.
 | [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Sales Development Representative I](https://www.zoominfo.com/careers?gh_jid=8995585002) | Entry-level | Bethesda, Maryland, United States; Vancouver, +1 |  | 🆕 7d |
 | [Gore Mutual Insurance](https://job-boards.greenhouse.io/goremutualinsurance) | [​​Junior Human Resource Business Partner​ (HRBP) 18-month contract](https://job-boards.greenhouse.io/goremutualinsurance/jobs/4736155006) | Entry-level | Cambridge, Ontario, Canada |  | 🆕 7d |
 | [DRW Montreal](https://job-boards.greenhouse.io/drwfr) | [Technicienne au soutien TI junior](https://job-boards.greenhouse.io/drwfr/jobs/8506825) | Entry-level | Montreal +1 |  | 🆕 7d |
-| [DRW](https://job-boards.greenhouse.io/drweng) | [Junior Infrastructure Support Technician](https://job-boards.greenhouse.io/drweng/jobs/8506824) | Entry-level | Montreal +1 |  | 🆕 7d |
 | [Clutch Technologies Inc.](https://job-boards.greenhouse.io/clutch) | [Apprentice Automotive Service Technician](https://job-boards.greenhouse.io/clutch/jobs/6303024004) | 🛠️ Apprentice/trainee | Mississauga, Ontario, Canada |  | 🆕 7d |
 | [Geoforce](https://jobs.ashbyhq.com/Geoforce) | [Junior Accountant](https://jobs.ashbyhq.com/Geoforce/22111236-e400-4559-9f66-5f4a065c0e90) | Entry-level | Hybrid, Calgary, AB, Canada +1 |  | 10d |
 | [INSTALILY.AI](https://job-boards.greenhouse.io/instalilyai) | [Software Engineer I, General - Toronto](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) | Entry-level | Toronto +1 |  | 11d |
 | [Quora](https://jobs.ashbyhq.com/quora) | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | 🎓 New grad | Remote - Multiple Locations +2 |  | 12d |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | [[2027] Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | 🎓 New grad | Vancouver, British Columbia, Canada |  | 13d |
 | [Loopio Inc.](https://jobs.ashbyhq.com/loopio) | [Customer Support Specialist I](https://jobs.ashbyhq.com/loopio/960fc9e3-a884-4261-b8d8-39ffde817693) | Entry-level | Toronto, ON Hub +1 |  | 13d |
-| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Production Support/SRE Analyst](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4736342006) | Entry-level | Halifax, Nova Scotia, Canada; Toronto, Ontari +2 | ❌ No | 14d |
+| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Production Support/SRE Analyst](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4736342006) | Entry-level | Halifax, Nova Scotia, Canada; Toronto, Ontari |  | 14d |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | [Software Engineer I, Session Replay - Infrastructure](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) | Entry-level | Vancouver +1 |  | 14d |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | [Software Engineer I, Session Replay - Product Engineering](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) | Entry-level | Vancouver +1 |  | 14d |
 | [okanagan](https://jobs.lever.co/okanagan) | [Library Technician I, Circulation - On-call](https://jobs.lever.co/okanagan/3e7f1d58-bf69-4cd5-bbd3-d6fe6851714a) | Entry-level | Vernon, BC +1 |  | 18d |
@@ -380,7 +379,6 @@ Newest 93 of 93.
 | [Evismart](https://job-boards.greenhouse.io/evismart) | [Junior Full Stack Engineer](https://job-boards.greenhouse.io/evismart/jobs/4457881009) | Entry-level | Vancouver, BC, Canada +1 |  | 2mo |
 | [getduranta](https://jobs.lever.co/getduranta) | [Junior Account Executive](https://jobs.lever.co/getduranta/3e85f39e-edbc-4acd-bbc5-67b2eec1956c) | Entry-level | Seattle, WA +2 |  | 2mo |
 | [Clutch Technologies Inc.](https://job-boards.greenhouse.io/clutch) | [Automotive Apprentice Technician](https://job-boards.greenhouse.io/clutch/jobs/6223343004) | 🛠️ Apprentice/trainee | Halifax, Nova Scotia, Canada |  | 2mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8031067003) | 🛠️ Apprentice/trainee | Long Beach, CA, United States +1 |  | 2mo |
 | [Fellow Insights Inc.](https://jobs.ashbyhq.com/fellowai) | [Software Engineer - New Grad (2026-2027)](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa) | 🎓 New grad | Ottawa +1 |  | 2mo |
 | [Brex](https://job-boards.greenhouse.io/brex) | [Brex Rotational Program](https://www.brex.com/careers/8864170002?gh_jid=8864170002) | Entry-level | Vancouver, British Columbia, Canada +3 |  | 2mo |
 | [Brex](https://job-boards.greenhouse.io/brex) | [Brex Rotational Program](https://www.brex.com/careers/8864174002?gh_jid=8864174002) | Entry-level | São Paulo, São Paulo, Brazil +3 |  | 2mo |
@@ -394,12 +392,7 @@ Newest 93 of 93.
 | [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Analyste au soutien à la production / Graduate Production Support Analyst – Canada (Montreal)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713118006) | 🎓 New grad | Montréal, Quebec, Canada | ❌ No | 3mo |
 | [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Développeur génie logiciel / Junior Software Developer – Canada (Montreal)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006) | Entry-level | Montréal, Quebec, Canada | ❌ No | 3mo |
 | [DoorDash Canada](https://job-boards.greenhouse.io/doordashcanada) | [Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)](https://job-boards.greenhouse.io/doordashcanada/jobs/8176003) | Entry-level | Toronto, ON |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986785003) | 🛠️ Apprentice/trainee | Ventura, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986779003) | 🛠️ Apprentice/trainee | Santa Monica, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986773003) | 🛠️ Apprentice/trainee | San Francisco, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986766003) | 🛠️ Apprentice/trainee | San Diego, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986704003) | 🛠️ Apprentice/trainee | Riverside, CA, United States +1 |  | 3mo |
-| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Java Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) | Entry-level | Halifax, Nova Scotia, Canada | ❌ No | 3mo |
+| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Java Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) | Entry-level | Halifax, Nova Scotia, Canada |  | 3mo |
 | [pointclickcare](https://jobs.lever.co/pointclickcare) | [Canada- Jr Software Engineer (SRE)](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) | Entry-level | Remote or Mississauga +1 |  | 3mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8157838) | 🎓 New grad | Toronto +1 |  | 3mo |
 | [LAPORTE L.E.I.](https://job-boards.greenhouse.io/englishcanada) | [Junior Refrigeration Engineer/EIT](https://job-boards.greenhouse.io/englishcanada/jobs/5396389008) | Entry-level | Canada +11 |  | 4mo |
@@ -433,9 +426,9 @@ Newest 93 of 93.
 <a id="united-kingdom"></a>
 ## 🇬🇧 United Kingdom
 
-Newest 100 of 284.
+Newest 100 of 283.
 
-**[See all 284 United Kingdom roles →](lists/united-kingdom.md)**
+**[See all 283 United Kingdom roles →](lists/united-kingdom.md)**
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -447,6 +440,7 @@ Newest 100 of 284.
 | [farfetch](https://jobs.lever.co/farfetch) | [Junior Display & Paid Social Specialist](https://jobs.lever.co/farfetch/74a32e02-416c-4b4d-a74f-a6d92c636730) | Entry-level | UK London, United Kingdom +1 |  | 🆕 6d |
 | [ClearScore Technology Limited](https://job-boards.greenhouse.io/clearscoretechnologylimited) | [Backend Engineer (Junior-Mid Level)](https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/5086863101) | Entry-level | London, England, United Kingdom |  | 🆕 6d |
 | [mulberry](https://jobs.lever.co/mulberry) | [Junior Merchandiser](https://jobs.lever.co/mulberry/36f78411-7b83-4b63-9824-bc8a38c31785) | Entry-level | Kensington Office, London +1 |  | 🆕 7d |
+| [Reachdesk Ltd](https://job-boards.greenhouse.io/reachdesk) | [Junior Business Systems Engineer](https://job-boards.eu.greenhouse.io/reachdesk/jobs/5084855101) | Entry-level | London, England, United Kingdom |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation and Characterization Engineer](https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation Engineer](https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
 | [audinate](https://jobs.lever.co/audinate) | [Junior Test Engineer](https://jobs.lever.co/audinate/f608b45d-6e05-477d-9f83-46be2d666b1e) | Entry-level | Sydney, New South Wales +1 |  | 11d |
@@ -508,14 +502,15 @@ Newest 100 of 284.
 | [BakerHicks](https://job-boards.greenhouse.io/bakerhicks) | [2027 Graduate - Geotechnical Engineer](https://job-boards.eu.greenhouse.io/bakerhicks/jobs/5047348101) | 🎓 New grad | London |  | 34d |
 | [Lorikeet](https://jobs.ashbyhq.com/lorikeet) | [Junior Account Executive (EMEA)](https://jobs.ashbyhq.com/Lorikeet/d5284f89-20f1-4f61-b3fd-2ec77900a8f0) | Entry-level | London, UK +1 | ❌ No | 35d |
 | [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Click Z - Graduate Content & Audience Strategist](https://job-boards.greenhouse.io/fosphamarketing/jobs/8411417) | 🎓 New grad | London, UK +1 |  | 35d |
-| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Fospha - Click Z Graduate Content and Audience Strategist](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409) | 🎓 New grad | London, UK +1 |  | 35d |
+| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Fospha - Click Z Graduate Content and Audience Strategist](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409) | 🎓 New grad | London, UK |  | 35d |
 | [Veramed](https://job-boards.greenhouse.io/veramed) | [Programmer I - Graduate Entry](https://veramed.com/job-detail?gh_jid=5033556101) | 🎓 New grad | Manchester; Swansea; Twickenham; United Kingd +1 |  | 38d |
 | [Aptura](https://jobs.ashbyhq.com/aptura) | [Junior Investment Banker (Fixed Term Contract)](https://jobs.ashbyhq.com/aptura/a2f471aa-cc6d-4fb6-a267-9ad8b8545ad9) | Entry-level | London +1 |  | 38d |
 | [Allego](https://job-boards.greenhouse.io/allego) | [Junior Support Engineer](https://job-boards.greenhouse.io/allego/jobs/4516796009) | Entry-level | Newcastle, UK - Remote +1 |  | 38d |
+| [Capital on Tap](https://job-boards.greenhouse.io/capitalontap) | [Junior Business Development Manager](https://job-boards.greenhouse.io/capitalontap/jobs/8923213002) | Entry-level | Brighton +1 |  | 39d |
 | [Taptap Send](https://jobs.ashbyhq.com/TaptapSend) | [Graduate Tax Analyst](https://jobs.ashbyhq.com/TaptapSend/122d33f9-34e8-443a-af6c-2603f7fbfce8) | 🎓 New grad | London +2 |  | 42d |
 | [FGS Global](https://job-boards.greenhouse.io/fgsglobal) | [2027 Graduate Programme - United Kingdom](https://job-boards.greenhouse.io/fgsglobal/jobs/5263082007) | 🎓 New grad | London +1 |  | 42d |
 | [Datavant](https://job-boards.greenhouse.io/datavant2) | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5473652008) | Entry-level | Birmingham, AL +1 | ❌ No | 42d |
-| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [BC Graduate - Fospha](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233) | 🎓 New grad | London, United Kingdom +1 |  | 45d |
+| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [BC Graduate - Fospha](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233) | 🎓 New grad | London, United Kingdom |  | 45d |
 | [Blockchain.com](https://job-boards.greenhouse.io/blockchain) | [Early Careers Program 2027 🚀](https://job-boards.greenhouse.io/blockchain/jobs/8379726) | 🎓 New grad | London +1 |  | 47d |
 | [bisnow](https://jobs.lever.co/bisnow) | [Entry Level Business Development Representative](https://jobs.lever.co/bisnow/d81e17e1-197c-42ef-b38b-3a38d16abba4) | Entry-level | London +1 |  | 47d |
 | [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Graduate Partnership Executive](https://job-boards.greenhouse.io/fosphamarketing/jobs/8356144) | 🎓 New grad | London, UK +1 |  | 52d |
@@ -531,23 +526,21 @@ Newest 100 of 284.
 | [prima](https://jobs.eu.lever.co/prima) | [Junior Bodily Injury Claims Handler](https://jobs.eu.lever.co/prima/8be2fabb-fcc1-4039-85dc-a6836189b30b) | Entry-level | Manchester +1 |  | 2mo |
 | [palantir](https://jobs.lever.co/palantir) | [Software Engineer, New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) | 🎓 New grad | London, United Kingdom +1 |  | 2mo |
 | [Options Technology](https://jobs.ashbyhq.com/options-it) | [Options Graduate & Placement Programme](https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75) | 🎓 New grad | Belfast, Northern Ireland +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | 🎓 New grad | Amsterdam, North Holland, Netherlands; London +4 |  | 2mo |
 | [G-P](https://job-boards.greenhouse.io/globalizationpartners) | [AI Engineer I](https://job-boards.greenhouse.io/globalizationpartners/jobs/8034413003) | Entry-level | United Kingdom (Remote-First) +1 |  | 2mo |
 | [G-P](https://job-boards.greenhouse.io/globalizationpartners) | [AI Engineer I](https://job-boards.greenhouse.io/globalizationpartners/jobs/8034410003) | Entry-level | Ireland (Remote-First) +1 |  | 2mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Entry-Level Clinical Data Technology Consulting](https://jobs.lever.co/veeva/2f54dda8-9a78-4bfe-89b5-a93a9500db1c) | Entry-level | United Kingdom - London +1 |  | 2mo |
 | [Dexory](https://job-boards.greenhouse.io/dexory) | [Graduate Sales Development Representative (EMEA)](https://job-boards.eu.greenhouse.io/dexory/jobs/5007951101) | 🎓 New grad | Wallingford +1 |  | 2mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Business Consultant - Entry-Level Life Sciences Consulting](https://jobs.lever.co/veeva/ae310551-4c21-4c6e-aec5-05da7e29c0e0) | Entry-level | United Kingdom - London +1 |  | 2mo |
 | [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Graduate Fire Engineer 2027 Start - Glasgow](https://job-boards.greenhouse.io/jensenhughes/jobs/5419186008) | 🎓 New grad | Glasgow, Scotland, United Kingdom |  | 2mo |
-| [DV Trading](https://job-boards.greenhouse.io/dvtrading) | [Graduate Software Engineer (DV Commodities)](https://job-boards.greenhouse.io/dvtrading/jobs/4742955005) | 🎓 New grad | London |  | 2mo |
 
-**[See all 284 United Kingdom roles →](lists/united-kingdom.md)**
+**[See all 283 United Kingdom roles →](lists/united-kingdom.md)**
 
 <a id="europe"></a>
 ## 🇪🇺 Europe
 
-Newest 100 of 315.
+Newest 100 of 321.
 
-**[See all 315 Europe roles →](lists/europe.md)**
+**[See all 321 Europe roles →](lists/europe.md)**
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -621,6 +614,13 @@ Newest 100 of 315.
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Strategy Consulting Apprentice - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233694003) | 🛠️ Apprentice/trainee | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Technology Graduate Program - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233691003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [Samlino Group](https://job-boards.greenhouse.io/ceg) | [Venture Graduate - Samlino Group](https://job-boards.greenhouse.io/ceg/jobs/8233688003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Finance - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233758003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Management - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233757003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Operations - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233756003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Graduate Program, Product - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233755003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Junior Executive - ComparaJa](https://job-boards.greenhouse.io/comparaja/jobs/8233735003) | Entry-level | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [Junior Executive - ComparaJá](https://job-boards.greenhouse.io/comparaja/jobs/8233754003) | Entry-level | Lisbon, Portugal +1 |  | 15d |
+| [ComparaJá](https://job-boards.greenhouse.io/comparaja) | [MBA Graduate Program - ComparaJa](https://job-boards.greenhouse.io/comparaja/jobs/8233729003) | 🎓 New grad | Lisbon, Portugal +1 |  | 15d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [SEM Junior Specialist](https://job-boards.greenhouse.io/wppmedia/jobs/5508564008) | Entry-level | Warsaw, Poland +1 |  | 17d |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/48c16e47-b7b6-4ce0-9f53-9023d471defe) | Entry-level | Germany - Berlin +1 |  | 17d |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/a4dfe0a4-c2ef-419e-8e31-45410743ce9d) | Entry-level | Spain - Barcelona +1 |  | 17d |
@@ -644,22 +644,15 @@ Newest 100 of 315.
 | [CarOnSale](https://job-boards.greenhouse.io/caronsale) | [(Junior) Strategy & Operations Manager Automotive (m/w/d)](https://job-boards.eu.greenhouse.io/caronsale/jobs/5060277101) | Entry-level | Berlin, Germany +1 |  | 21d |
 | [audibene / hear.com](https://job-boards.greenhouse.io/audibenehearcom) | [Junior Marketing Manager for Dutch market – Berlin](https://job-boards.greenhouse.io/audibenehearcom/jobs/8456021) | Entry-level | Berlin, Berlin, Germany +1 |  | 21d |
 | [Isar Aerospace SE](https://job-boards.greenhouse.io/isaraerospace) | [( Junior) AIT Engineer, Spectrum AIT (m/f/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059039101) | Entry-level | Parsdorf, Bavaria, Germany |  | 24d |
-| [Enpal](https://jobs.ashbyhq.com/enpal) | [(Junior) Business Operations Manager:in – Contracts (w/m/d)](https://jobs.ashbyhq.com/enpal/a89fd402-d423-4d2e-989d-bfdb19ca3339) | Entry-level | Berlin +1 |  | 24d |
-| [engelvoelkers](https://jobs.eu.lever.co/engelvoelkers) | [Junior Baufinanzierungsberater (w/m/d)* in Festanstellung](https://jobs.eu.lever.co/engelvoelkers/0b06874a-7f80-4878-9979-358e3796abf6) | Entry-level | HafenCity, Hamburg, Germany +1 |  | 24d |
-| [Emma Sleep](https://jobs.lever.co/emma-sleep) | [Junior Accounts Receivable Accountant](https://jobs.lever.co/emma-sleep/f8ad4792-d592-4ffe-b79d-9b77b19f8c5b) | Entry-level | Lisbon +1 |  | 24d |
-| [A11](https://job-boards.greenhouse.io/projectaservicesgmbhcokg) | [Junior Logistics Specialist (m/f/d)](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8971994002) | Entry-level | Berlin +1 |  | 24d |
-| [Yepoda](https://jobs.ashbyhq.com/yepoda) | [Junior Influencer Marketing (m/f/d) \| US Market](https://jobs.ashbyhq.com/yepoda/c86aa5cd-5077-4a3f-89e7-29da40a81ca0) | Entry-level | Berlin +1 |  | 25d |
-| [EverAI](https://jobs.ashbyhq.com/everai) | [Junior Performance Marketer (Remote - Spain)](https://jobs.ashbyhq.com/everai/c4191d10-95a1-4c48-984a-8a00d7b8052f) | Entry-level | Spain |  | 25d |
-| [EverAI](https://jobs.ashbyhq.com/everai) | [Junior Performance Marketer (Remote - Poland)](https://jobs.ashbyhq.com/everai/fbb318aa-7be1-47e5-bea3-34e49887221b) | Entry-level | Poland |  | 25d |
 
-**[See all 315 Europe roles →](lists/europe.md)**
+**[See all 321 Europe roles →](lists/europe.md)**
 
 <a id="asia-pacific-and-other"></a>
 ## 🌏 Asia-Pacific, Middle East and other
 
-Newest 100 of 137.
+Newest 100 of 138.
 
-**[See all 137 Asia-Pacific, Middle East and other roles →](lists/asia-pacific-and-other.md)**
+**[See all 138 Asia-Pacific, Middle East and other roles →](lists/asia-pacific-and-other.md)**
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -669,7 +662,7 @@ Newest 100 of 137.
 | [gohighlevel](https://jobs.lever.co/gohighlevel) | [Customer Support Representative I](https://jobs.lever.co/gohighlevel/e738ad7a-4d1c-4207-a8d4-e1388128ff9d) | Entry-level | India +1 |  | 🆕 5d |
 | [dnb](https://jobs.lever.co/dnb) | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Entry-level | Hyderabad - India +1 |  | 🆕 6d |
 | [OLIVER - APAC](https://job-boards.greenhouse.io/oliverseapac) | [Junior Project Manager](https://job-boards.greenhouse.io/oliverseapac/jobs/8411019) | Entry-level | Singapore, Singapore +1 |  | 🆕 7d |
-| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, High-Throughput Synthesis](https://job-boards.greenhouse.io/nurix/jobs/8996105002) | Entry-level | Brisbane, California |  | 🆕 7d |
+| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, High-Throughput Synthesis](https://job-boards.greenhouse.io/nurix/jobs/8996105002) | Entry-level | Brisbane, California +1 |  | 🆕 7d |
 | [jobgether](https://jobs.lever.co/jobgether) | [Trainee Security Analyst](https://jobs.lever.co/jobgether/100a3d38-0bff-40e4-b65a-d6ad34fb7e71) | 🛠️ Apprentice/trainee | India +1 |  | 🆕 7d |
 | [New Era Technology](https://job-boards.greenhouse.io/neweratech) | [Entry Level Support Engineer](https://job-boards.greenhouse.io/neweratech/jobs/8989895002) | Entry-level | New Zealand -Kaitiaia +1 |  | 11d |
 | [B2C2](https://job-boards.greenhouse.io/b2c2) | [IT - Junior Technology Support - Tokyo](https://job-boards.eu.greenhouse.io/b2c2/jobs/5083297101) | Entry-level | TOKYO +1 |  | 11d |
@@ -729,9 +722,8 @@ Newest 100 of 137.
 | [Connor, Clark & Lunn Financial Group Ltd.](https://job-boards.greenhouse.io/cclfg) | [Apprentice, IT Operations](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4464994009) | 🛠️ Apprentice/trainee | Gurugram, Haryana, India |  | 59d |
 | [Stable Money1](https://jobs.lever.co/stable-money1) | [Finance Trainee (CA Industrial Training)](https://jobs.lever.co/stable-money1/9d1707ee-726c-4126-a513-25eae28daabd) | 🛠️ Apprentice/trainee | Bengaluru +1 |  | 2mo |
 | [protolabs](https://jobs.lever.co/protolabs) | [Junior Sourcing Manager](https://jobs.lever.co/protolabs/81790539-07e3-41ca-b83b-506a5a7b10d8) | Entry-level | Hyderabad +1 |  | 2mo |
-| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, Medicinal Chemistry](https://job-boards.greenhouse.io/nurix/jobs/8910067002) | Entry-level | Brisbane, California, United States |  | 2mo |
+| [Nurix](https://job-boards.greenhouse.io/nurix) | [Scientist I, Medicinal Chemistry](https://job-boards.greenhouse.io/nurix/jobs/8910067002) | Entry-level | Brisbane, California, United States +1 |  | 2mo |
 | [Maxima Consulting](https://jobs.ashbyhq.com/maxima-consulting) | [Junior / Mid-Level Talent Sourcer (Global)](https://jobs.ashbyhq.com/maxima-consulting/e8048fa6-d83b-490f-b13a-089261593cfd) | Entry-level | India - Pune +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | 🎓 New grad | Amsterdam, North Holland, Netherlands; London +4 |  | 2mo |
 | [HoYoverse](https://jobs.ashbyhq.com/hoyoverse) | [Test Development Engineer - Entry Level](https://jobs.ashbyhq.com/hoyoverse/68d044cb-57b9-4fee-a4e3-b35ae4b63f94) | Entry-level | Singapore |  | 2mo |
 | [Jensen Hughes](https://job-boards.greenhouse.io/jensenhughes) | [Fire Protection Graduate](https://job-boards.greenhouse.io/jensenhughes/jobs/5454783008) | 🎓 New grad | Brisbane, Queensland, Australia |  | 2mo |
 | [Nivoda](https://jobs.ashbyhq.com/nivoda) | [Junior CAD Designer (Export Market)](https://jobs.ashbyhq.com/Nivoda/be3f1b59-b69d-480a-adcb-21b23879f614) | Entry-level | Mumbai +1 |  | 2mo |
@@ -741,7 +733,6 @@ Newest 100 of 137.
 | [Showpad](https://job-boards.greenhouse.io/showpad) | [Junior Web Developer](https://job-boards.greenhouse.io/showpad/jobs/8245399) | Entry-level | Pune |  | 2mo |
 | [ZURU](https://jobs.ashbyhq.com/zuru) | [Junior Data & AI Engineer](https://jobs.ashbyhq.com/zuru/8b54d1db-4a13-4ad1-8b8f-9363c5e862cb) | Entry-level | Auckland \| New Zealand +1 |  | 2mo |
 | [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) | [Software Engineer, C++ - Graduate Opportunity](https://www.tower-research.com/open-positions/?gh_jid=8245433) | 🎓 New grad | Hong Kong, Singapore +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Graduate Central Execution Trader](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8862376002) | 🎓 New grad | Singapore |  | 2mo |
 | [loftorbital](https://jobs.lever.co/loftorbital) | [Orbitworks Early Careers Talent Pool 🚀](https://jobs.lever.co/loftorbital/8a38ed2d-48af-4b25-8b57-a75def3f3b70) | 🎓 New grad | Abu Dhabi +1 |  | 3mo |
 | [lalamove](https://jobs.lever.co/lalamove) | [Global Trainee Program 2027 (Hong Kong based)](https://jobs.lever.co/lalamove/abe4f195-9a25-4ffb-85dd-ceb6ea8d6a06) | 🛠️ Apprentice/trainee | Singapore +1 |  | 3mo |
 | [Maincode](https://jobs.ashbyhq.com/maincode) | [Graduate Software Engineer (Melbourne)](https://jobs.ashbyhq.com/maincode/129767f8-4e81-4998-b71b-0807d516ea12) | 🎓 New grad | Melbourne +1 |  | 3mo |
@@ -763,15 +754,17 @@ Newest 100 of 137.
 | [ASM](https://job-boards.greenhouse.io/asm) | [Engineer I, Field Service](https://www.asm.com/open-vacancies/?gh_jid=4895879101) | Entry-level | Singapore +1 |  | 4mo |
 | [AiPrise](https://jobs.ashbyhq.com/aiprise) | [Software Engineer I (Bangalore, India)](https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6) | Entry-level | Bengaluru +1 |  | 4mo |
 | [Taboola](https://job-boards.greenhouse.io/taboola) | [Junior Sales Manager](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) | Entry-level | Mumbai, India |  | 4mo |
+| [Shift](https://jobs.ashbyhq.com/shift) | [Trainee Analyst](https://jobs.ashbyhq.com/shift/87c46823-0571-4eeb-8942-f3c7e35def2e) | 🛠️ Apprentice/trainee | India |  | 4mo |
+| [Halter](https://jobs.ashbyhq.com/halter) | [Junior Software Engineer - Fleet Operations](https://jobs.ashbyhq.com/halter/9feed00e-2d72-46ec-b535-3377adce9cf7) | Entry-level | Auckland +1 |  | 4mo |
 
-**[See all 137 Asia-Pacific, Middle East and other roles →](lists/asia-pacific-and-other.md)**
+**[See all 138 Asia-Pacific, Middle East and other roles →](lists/asia-pacific-and-other.md)**
 
 <a id="remote-or-unlisted"></a>
 ## 🌐 Remote or location not parsed
 
-Newest 100 of 999.
+Newest 100 of 541.
 
-**[See all 999 Remote or location not parsed roles →](lists/remote-or-unlisted.md)**
+**[See all 541 Remote or location not parsed roles →](lists/remote-or-unlisted.md)**
 
 | Company | Role | Type | Location | Visa sponsorship | Age |
 |---|---|---|---|---|---:|
@@ -784,7 +777,7 @@ Newest 100 of 999.
 | [Ocado Group](https://job-boards.greenhouse.io/ocadogroup) | [Junior Software Engineer (Maternity Cover)](https://careers.ocadogroup.com/jobs/details?gh_jid=5047547101&gh_jid=5047547101) | Entry-level | Sofia, Bulgaria +1 |  | 🆕 5d |
 | [Lucid Motors](https://job-boards.greenhouse.io/lucidmotors) | [Jr. Metal Finisher](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) | Entry-level | Saudi Arabia +1 |  | 🆕 5d |
 | [Lucid Motors](https://job-boards.greenhouse.io/lucidmotors) | [Jr. Underbody Sealer Manual Application Technician - Paint](https://lucidmotors.com/careers/search/5299425007?gh_jid=5299425007) | Entry-level | Saudi Arabia +1 |  | 🆕 5d |
-| [iFood](https://job-boards.greenhouse.io/ifoodcarreiras) | [ANALISTA JR OPERACOES E MONITORAMENTO LOGISTICO](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8988286002) | Entry-level | Brasil |  | 🆕 5d |
+| [iFood](https://job-boards.greenhouse.io/ifoodcarreiras) | [ANALISTA JR OPERACOES E MONITORAMENTO LOGISTICO](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8988286002) | Entry-level | Brasil +1 |  | 🆕 5d |
 | [gohighlevel](https://jobs.lever.co/gohighlevel) | [Customer Support Representative I](https://jobs.lever.co/gohighlevel/893d71bc-eea7-49ad-bca8-275b5fd92d59) | Entry-level | Philippines +1 |  | 🆕 5d |
 | [Formlabs](https://job-boards.greenhouse.io/formlabs) | [Junior Event Marketing Specialist](https://careers.formlabs.com/job/8511123/apply/?gh_jid=8511123) | Entry-level | Budapest, Hungary +1 |  | 🆕 5d |
 | [fonio](https://jobs.ashbyhq.com/fonio) | [Junior Customer Success Manager (Brazil)](https://jobs.ashbyhq.com/fonio/7d62b539-afb1-4714-984f-1876b2d66dc1) | Entry-level | Campinas, São Paulo +1 |  | 🆕 5d |
@@ -803,33 +796,37 @@ Newest 100 of 999.
 | [Apify Technologies s.r.o.](https://jobs.ashbyhq.com/apify) | [Junior Office Manager](https://jobs.ashbyhq.com/apify/4f235a7c-8735-44e4-8ab9-2dfe31e6619a) | Entry-level | Prague +1 |  | 🆕 6d |
 | [Verra Mobility](https://job-boards.greenhouse.io/verramobility) | [Customer Accountant I / Payment Specialist I](https://job-boards.greenhouse.io/verramobility/jobs/4730528006) | Entry-level | AZ_Mesa_HQ |  | 🆕 7d |
 | [Uber Freight](https://job-boards.greenhouse.io/uberfreight) | [Customer Support Specialist I](https://job-boards.greenhouse.io/uberfreight/jobs/5497759008) | Entry-level | Monterrey, NL 64640, Mexico +1 |  | 🆕 7d |
-| [iFood](https://job-boards.greenhouse.io/ifoodcarreiras) | [Analista Business Intelligence Junior \| Devlog](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8899780002) | Entry-level | Brasil |  | 🆕 7d |
+| [Inter Carreiras](https://job-boards.greenhouse.io/inter) | [REAL ESTATE CONSULTANT I \| FORTALEZA OFFICE CE](https://boards.greenhouse.io/inter/jobs/4765017005?gh_jid=4765017005) | Entry-level | Fortaleza, CE +1 |  | 🆕 7d |
+| [iFood](https://job-boards.greenhouse.io/ifoodcarreiras) | [Analista Business Intelligence Junior \| Devlog](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8899780002) | Entry-level | Brasil +1 |  | 🆕 7d |
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Transaction Monitoring Specialist I](https://job-boards.greenhouse.io/gocardless/jobs/8485038) | Entry-level | Riga, Latvia +1 |  | 🆕 7d |
 | [Formlabs](https://job-boards.greenhouse.io/formlabs) | [Product Engineer, Early Career (Budapest, HU)](https://careers.formlabs.com/job/8506212/apply/?gh_jid=8506212) | 🎓 New grad | Budapest, Hungary +1 |  | 🆕 7d |
 | [DEPT®](https://job-boards.greenhouse.io/dept) | [Paid Social Advertising Trainee](https://job-boards.greenhouse.io/dept/jobs/8436961) | 🛠️ Apprentice/trainee | Budapest +1 |  | 🆕 7d |
 | [Datavant](https://job-boards.greenhouse.io/datavant2) | [Health Information Specialist I-Onsite](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502246008) | Entry-level | Illinois | ❌ No | 🆕 7d |
 | [CyberMedia Technologies](https://job-boards.greenhouse.io/cybermediatechnologies) | [Junior Software Developer/Cobol Developer](https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008) | Entry-level | Cleveland, Ohio +1 |  | 🆕 7d |
-| [Clera](https://jobs.ashbyhq.com/clera) | [Junior Finance Manager](https://jobs.ashbyhq.com/Clera/6275e9f0-a42c-4de3-8676-c89b8a6954ed) | Entry-level | remote |  | 🆕 7d |
-| [ASM](https://job-boards.greenhouse.io/asm) | [Field Service Engineer(New graduates/Pyeongtaek)](https://www.asm.com/open-vacancies/?gh_jid=5082304101) | 🎓 New grad | South Korea > Pyeongtaek |  | 🆕 7d |
+| [Cottonwood Residential](https://job-boards.greenhouse.io/cottonwoodresidential) | [Maintenance Technician I at Stonebriar of Frisco Apartments](https://job-boards.greenhouse.io/cottonwoodresidential/jobs/6303888004) | Entry-level | Texas - Frisco |  | 🆕 7d |
+| [ASM](https://job-boards.greenhouse.io/asm) | [Field Service Engineer(New graduates/Pyeongtaek)](https://www.asm.com/open-vacancies/?gh_jid=5082304101) | 🎓 New grad | South Korea > Pyeongtaek +1 |  | 🆕 7d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [Graphic Designer（Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4473645009) | 🎓 New grad | Kuala Lumpur +1 |  | 8d |
 | [DeepIntent](https://job-boards.greenhouse.io/deepintent) | [Junior Software Engineer](https://job-boards.greenhouse.io/deepintent/jobs/6300309004) | Entry-level | Banja Luka, Bosnia and Herzegovina +1 |  | 9d |
 | [xm](https://jobs.eu.lever.co/xm) | [Junior Product Operations Officer](https://jobs.eu.lever.co/xm/59f1a0b4-6616-4d1e-991b-3712c12ac228) | Entry-level | Limassol +2 |  | 10d |
 | [Verra Mobility](https://job-boards.greenhouse.io/verramobility) | [Field Service Technician I](https://job-boards.greenhouse.io/verramobility/jobs/4729009006) | Entry-level | Washington DC_Office |  | 10d |
 | [Payscale](https://jobs.ashbyhq.com/Payscale) | [Customer Operations Analyst I](https://jobs.ashbyhq.com/Payscale/27130b0f-6664-4a90-9a6b-de6b5fba3be7) | Entry-level | Manila Office +1 |  | 10d |
-| [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://job-boards.greenhouse.io/canonical/jobs/8456286) | 🎓 New grad | Home based - Worldwide +1 |  | 10d |
 | [Alarm.com](https://job-boards.greenhouse.io/alarmcom) | [Device Engineer I](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) | Entry-level | Tysons, Virginia |  | 10d |
 | [MKS2 Technologies](https://job-boards.greenhouse.io/mks2technologies) | [Jr. Test Engineer (Cloud & Data Systems) (Remote)](https://www.mks2.com/job/6298527004?gh_jid=6298527004) | Entry-level | Remote +1 |  | 11d |
 | [MKS2 Technologies](https://job-boards.greenhouse.io/mks2technologies) | [Junior DataOps Engineer](https://www.mks2.com/job/6298270004?gh_jid=6298270004) | Entry-level | Remote +1 |  | 11d |
 | [Iovino Enterprises](https://job-boards.greenhouse.io/iovino) | [Junior Estimator](https://job-boards.greenhouse.io/iovino/jobs/5514179008) | Entry-level | Great Neck, Long Island +1 |  | 11d |
 | [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Junior Order to Cash Analyst - Fixed term Contract](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5078449101) | Entry-level | Manila |  | 11d |
 | [Fever](https://job-boards.greenhouse.io/feverup) | [Junior Project Manager](https://job-boards.eu.greenhouse.io/feverup/jobs/5082859101) | Entry-level | Brussels |  | 11d |
-| [BTG Pactual](https://job-boards.greenhouse.io/btgpactual) | [Analista de Operações Jr](https://carreiras.btgpactual.com/vagas?gh_jid=6283971004) | Entry-level | São Paulo |  | 11d |
+| [BTG Pactual](https://job-boards.greenhouse.io/btgpactual) | [Analista de Operações Jr](https://carreiras.btgpactual.com/vagas?gh_jid=6283971004) | Entry-level | São Paulo +1 |  | 11d |
 | [Verra Mobility](https://job-boards.greenhouse.io/verramobility) | [Processing Specialist I](https://job-boards.greenhouse.io/verramobility/jobs/4733802006) | Entry-level | Arizona_Remote |  | 12d |
 | [Ebury](https://job-boards.greenhouse.io/ebury) | [Junior Client Servicing Executive - Ebury Institutional (French Speaker)](https://job-boards.eu.greenhouse.io/ebury/jobs/5079195101) | Entry-level | León |  | 12d |
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [School Behavioral Technician Trainee, Behavioral Health](https://jobs.bayada.com/en/jobs?gh_jid=8989570002) | 🛠️ Apprentice/trainee | Waimea HI 96796 \| 21.955716 \| -159.6680055 +2 |  | 12d |
 | [Astera Labs](https://job-boards.greenhouse.io/asteralabs) | [Junior Firmware SW Engineer](https://job-boards.greenhouse.io/asteralabs/jobs/4765007005) | Entry-level | Tel Aviv-Yafo, Tel Aviv District, Israel +1 |  | 12d |
 | [ABC Legal Services](https://job-boards.greenhouse.io/abclegalservices) | [Jr. Account Manager-Internal Opening Only](https://www.abclegal.com/job-openings/job?id=8237400003&gh_jid=8237400003) | Entry-level | Remote |  | 12d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4537260009) | 🎓 New grad | KL Eco City Kuala Lumpur +1 |  | 13d |
+| [Reolink](https://job-boards.greenhouse.io/reolink) | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://job-boards.greenhouse.io/reolink/jobs/4537262009) | 🎓 New grad | KL Eco City +1 |  | 13d |
 | [Netskope](https://job-boards.greenhouse.io/netskope) | [Information Technology Trainee](https://www.netskope.com/company/careers/open-positions/?gh_jid=8487386) | 🛠️ Apprentice/trainee | Taguig, Taguig, Philippines |  | 13d |
 | [Lucid Motors](https://job-boards.greenhouse.io/lucidmotors) | [Jr. Repair Technician](https://lucidmotors.com/careers/search/5299689007?gh_jid=5299689007) | Entry-level | King Abdullah Economic City, 02 |  | 13d |
+| [Inter Carreiras](https://job-boards.greenhouse.io/inter) | [TECH PRODUCT SPECIALIST I \| PE SERV SHOP MG](https://boards.greenhouse.io/inter/jobs/4748261005?gh_jid=4748261005) | Entry-level | Belo Horizonte, MG +1 |  | 13d |
 | [Habitat Health](https://job-boards.greenhouse.io/habitathealth) | [Contracts Manager (Junior Paralegal)](https://job-boards.greenhouse.io/habitathealth/jobs/5511490008) | Entry-level | Remote |  | 13d |
 | [Doctolib](https://jobs.ashbyhq.com/doctolib) | [Workplace Experience Junior Associate (x/f/m) - Milan](https://jobs.ashbyhq.com/doctolib/c8e68ea4-551c-40c6-bfc9-358f6e53d22b) | Entry-level | Milan +1 |  | 13d |
 | [BridgeBio Pharma](https://job-boards.greenhouse.io/bridgebio) | [Scientist I](https://job-boards.greenhouse.io/bridgebio/jobs/5324567007) | Entry-level | MBC Lab |  | 13d |
@@ -851,12 +848,12 @@ Newest 100 of 999.
 | [Lucid Motors](https://job-boards.greenhouse.io/lucidmotors) | [Jr. Manufacturing Technician](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) | Entry-level | Saudi Arabia +1 |  | 17d |
 | [Ebury](https://job-boards.greenhouse.io/ebury) | [Business Developer - Junior FX Sales](https://job-boards.eu.greenhouse.io/ebury/jobs/5076176101) | Entry-level | Santiago |  | 17d |
 | [Ebury](https://job-boards.greenhouse.io/ebury) | [Junior FX Structurer](https://job-boards.eu.greenhouse.io/ebury/jobs/5075855101) | Entry-level | Sofia |  | 17d |
-| [DH Pace](https://job-boards.greenhouse.io/dhpace) | [Commercial Door Installer - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509206008) | 🛠️ Apprentice/trainee | Madison AL |  | 17d |
+| [DH Pace](https://job-boards.greenhouse.io/dhpace) | [Commercial Door Installer - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509206008) | 🛠️ Apprentice/trainee | Madison AL +1 |  | 17d |
 | [DH Pace](https://job-boards.greenhouse.io/dhpace) | [Commercial Door Service Technician - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509207008) | 🛠️ Apprentice/trainee | Madison AL +1 |  | 17d |
 | [DH Pace](https://job-boards.greenhouse.io/dhpace) | [Residential Door Installer - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509287008) | 🛠️ Apprentice/trainee | Madison AL +1 |  | 17d |
 | [DH Pace](https://job-boards.greenhouse.io/dhpace) | [Residential Door Service Technician - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509302008) | 🛠️ Apprentice/trainee | Madison AL +1 |  | 17d |
 | [Coforge](https://job-boards.greenhouse.io/encora10) | [Asistente Junior de Investigación (Research)](https://job-boards.greenhouse.io/encora10/jobs/5317600007) | Entry-level | Peru +1 |  | 17d |
-| [BTG Pactual](https://job-boards.greenhouse.io/btgpactual) | [Analista de Operações Jr \| Cayman Fundos](https://carreiras.btgpactual.com/vagas?gh_jid=6289434004) | Entry-level | São Paulo |  | 17d |
+| [BTG Pactual](https://job-boards.greenhouse.io/btgpactual) | [Analista de Operações Jr \| Cayman Fundos](https://carreiras.btgpactual.com/vagas?gh_jid=6289434004) | Entry-level | São Paulo +1 |  | 17d |
 | [ília](https://job-boards.greenhouse.io/ilia) | [JR Analista de Departamento Pessoal - Exclusiva para Pessoas com Deficiência (PCD)](https://job-boards.greenhouse.io/ilia/jobs/6286614004) | Entry-level | Brasil +1 |  | 18d |
 | [Tripledot Studios](https://job-boards.greenhouse.io/tripledotstudios) | [Junior Level Designer](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5074033101) | Entry-level | Jakarta +1 |  | 18d |
 | [Salt Security](https://job-boards.greenhouse.io/saltsecurity) | [Cyber Analyst (Entry Level)](https://salt.security/job-board?gh_jid=5323330007) | Entry-level | Tel Aviv +1 |  | 18d |
@@ -867,16 +864,12 @@ Newest 100 of 999.
 | [Lucid Motors](https://job-boards.greenhouse.io/lucidmotors) | [Jr. Manufacturing Technician](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) | Entry-level | Saudi Arabia +1 |  | 18d |
 | [Elo](https://job-boards.greenhouse.io/elo) | [Analista Fiscal Junior \| Vaga Afirmativa PcD](https://job-boards.greenhouse.io/elo/jobs/4530435009) | Entry-level | Barueri/SP +1 |  | 18d |
 | [destinationknot](https://jobs.lever.co/destinationknot) | [Online \| Customer Service – Booking Hotels \| Entry Level](https://jobs.lever.co/destinationknot/5685ce5a-ce30-4e81-916c-76be5e9e1435) | Entry-level | Jamacia +1 |  | 18d |
-| [Datavant](https://job-boards.greenhouse.io/datavant2) | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481559008) | Entry-level | Remote - South Carolina |  | 18d |
 | [Arrive](https://jobs.ashbyhq.com/arrive) | [Junior B2B Account Executive](https://jobs.ashbyhq.com/arrive/694d956f-dbeb-4873-830d-a87a0aa17b25) | Entry-level | Prague +1 |  | 18d |
 | [Arrive](https://jobs.ashbyhq.com/arrive) | [B2B Junior Account Executive](https://jobs.ashbyhq.com/arrive/5d9313c2-2908-437a-ab20-08cabda3fde5) | Entry-level | Ljubljana, Slovenia |  | 18d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Pessoa Analista de BI Junior](https://job-boards.greenhouse.io/wppmedia/jobs/5501682008) | Entry-level | Sao Paulo, Brazil +1 |  | 19d |
 | [Formlabs](https://job-boards.greenhouse.io/formlabs) | [German speaking - Technical Support Specialist (fresh STEM grads)](https://careers.formlabs.com/job/8468982/apply/?gh_jid=8468982) | 🎓 New grad | Budapest, Hungary +1 |  | 19d |
-| [Formlabs](https://job-boards.greenhouse.io/formlabs) | [Italian speaking - Technical Support Specialist (fresh STEM grads)](https://careers.formlabs.com/job/8468976/apply/?gh_jid=8468976) | 🎓 New grad | Budapest, Hungary +1 |  | 19d |
-| [Eliot Community Human Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices) | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5506386008) | Entry-level | Littleton, Massachusetts +1 |  | 19d |
-| [Datavant](https://job-boards.greenhouse.io/datavant2) | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495578008) | Entry-level | Hackensack NJ 07601 +1 | ❌ No | 19d |
 
-**[See all 999 Remote or location not parsed roles →](lists/remote-or-unlisted.md)**
+**[See all 541 Remote or location not parsed roles →](lists/remote-or-unlisted.md)**
 
 ## How it works
 

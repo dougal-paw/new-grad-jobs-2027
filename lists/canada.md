@@ -1,4 +1,4 @@
-# 🇨🇦 Canada: 93 open new-grad, entry-level and junior roles
+# 🇨🇦 Canada: 86 open new-grad, entry-level and junior roles
 
 Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 
@@ -8,14 +8,13 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Sales Development Representative I](https://www.zoominfo.com/careers?gh_jid=8995585002) | Entry-level | Bethesda, Maryland, United States; Vancouver, +1 |  | 🆕 7d |
 | [Gore Mutual Insurance](https://job-boards.greenhouse.io/goremutualinsurance) | [​​Junior Human Resource Business Partner​ (HRBP) 18-month contract](https://job-boards.greenhouse.io/goremutualinsurance/jobs/4736155006) | Entry-level | Cambridge, Ontario, Canada |  | 🆕 7d |
 | [DRW Montreal](https://job-boards.greenhouse.io/drwfr) | [Technicienne au soutien TI junior](https://job-boards.greenhouse.io/drwfr/jobs/8506825) | Entry-level | Montreal +1 |  | 🆕 7d |
-| [DRW](https://job-boards.greenhouse.io/drweng) | [Junior Infrastructure Support Technician](https://job-boards.greenhouse.io/drweng/jobs/8506824) | Entry-level | Montreal +1 |  | 🆕 7d |
 | [Clutch Technologies Inc.](https://job-boards.greenhouse.io/clutch) | [Apprentice Automotive Service Technician](https://job-boards.greenhouse.io/clutch/jobs/6303024004) | 🛠️ Apprentice/trainee | Mississauga, Ontario, Canada |  | 🆕 7d |
 | [Geoforce](https://jobs.ashbyhq.com/Geoforce) | [Junior Accountant](https://jobs.ashbyhq.com/Geoforce/22111236-e400-4559-9f66-5f4a065c0e90) | Entry-level | Hybrid, Calgary, AB, Canada +1 |  | 10d |
 | [INSTALILY.AI](https://job-boards.greenhouse.io/instalilyai) | [Software Engineer I, General - Toronto](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) | Entry-level | Toronto +1 |  | 11d |
 | [Quora](https://jobs.ashbyhq.com/quora) | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | 🎓 New grad | Remote - Multiple Locations +2 |  | 12d |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | [[2027] Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | 🎓 New grad | Vancouver, British Columbia, Canada |  | 13d |
 | [Loopio Inc.](https://jobs.ashbyhq.com/loopio) | [Customer Support Specialist I](https://jobs.ashbyhq.com/loopio/960fc9e3-a884-4261-b8d8-39ffde817693) | Entry-level | Toronto, ON Hub +1 |  | 13d |
-| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Production Support/SRE Analyst](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4736342006) | Entry-level | Halifax, Nova Scotia, Canada; Toronto, Ontari +2 | ❌ No | 14d |
+| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Production Support/SRE Analyst](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4736342006) | Entry-level | Halifax, Nova Scotia, Canada; Toronto, Ontari |  | 14d |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | [Software Engineer I, Session Replay - Infrastructure](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) | Entry-level | Vancouver +1 |  | 14d |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | [Software Engineer I, Session Replay - Product Engineering](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) | Entry-level | Vancouver +1 |  | 14d |
 | [okanagan](https://jobs.lever.co/okanagan) | [Library Technician I, Circulation - On-call](https://jobs.lever.co/okanagan/3e7f1d58-bf69-4cd5-bbd3-d6fe6851714a) | Entry-level | Vernon, BC +1 |  | 18d |
@@ -48,7 +47,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Evismart](https://job-boards.greenhouse.io/evismart) | [Junior Full Stack Engineer](https://job-boards.greenhouse.io/evismart/jobs/4457881009) | Entry-level | Vancouver, BC, Canada +1 |  | 2mo |
 | [getduranta](https://jobs.lever.co/getduranta) | [Junior Account Executive](https://jobs.lever.co/getduranta/3e85f39e-edbc-4acd-bbc5-67b2eec1956c) | Entry-level | Seattle, WA +2 |  | 2mo |
 | [Clutch Technologies Inc.](https://job-boards.greenhouse.io/clutch) | [Automotive Apprentice Technician](https://job-boards.greenhouse.io/clutch/jobs/6223343004) | 🛠️ Apprentice/trainee | Halifax, Nova Scotia, Canada |  | 2mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8031067003) | 🛠️ Apprentice/trainee | Long Beach, CA, United States +1 |  | 2mo |
 | [Fellow Insights Inc.](https://jobs.ashbyhq.com/fellowai) | [Software Engineer - New Grad (2026-2027)](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa) | 🎓 New grad | Ottawa +1 |  | 2mo |
 | [Brex](https://job-boards.greenhouse.io/brex) | [Brex Rotational Program](https://www.brex.com/careers/8864170002?gh_jid=8864170002) | Entry-level | Vancouver, British Columbia, Canada +3 |  | 2mo |
 | [Brex](https://job-boards.greenhouse.io/brex) | [Brex Rotational Program](https://www.brex.com/careers/8864174002?gh_jid=8864174002) | Entry-level | São Paulo, São Paulo, Brazil +3 |  | 2mo |
@@ -62,12 +60,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Analyste au soutien à la production / Graduate Production Support Analyst – Canada (Montreal)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713118006) | 🎓 New grad | Montréal, Quebec, Canada | ❌ No | 3mo |
 | [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Développeur génie logiciel / Junior Software Developer – Canada (Montreal)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006) | Entry-level | Montréal, Quebec, Canada | ❌ No | 3mo |
 | [DoorDash Canada](https://job-boards.greenhouse.io/doordashcanada) | [Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)](https://job-boards.greenhouse.io/doordashcanada/jobs/8176003) | Entry-level | Toronto, ON |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986785003) | 🛠️ Apprentice/trainee | Ventura, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986779003) | 🛠️ Apprentice/trainee | Santa Monica, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986773003) | 🛠️ Apprentice/trainee | San Francisco, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986766003) | 🛠️ Apprentice/trainee | San Diego, CA, United States +1 |  | 3mo |
-| [3 Day Blinds (Sales)](https://job-boards.greenhouse.io/3dayblindssales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986704003) | 🛠️ Apprentice/trainee | Riverside, CA, United States +1 |  | 3mo |
-| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Java Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) | Entry-level | Halifax, Nova Scotia, Canada | ❌ No | 3mo |
+| [mthree Recruiting Portal](https://job-boards.greenhouse.io/mthreerecruitingportal) | [Junior Java Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) | Entry-level | Halifax, Nova Scotia, Canada |  | 3mo |
 | [pointclickcare](https://jobs.lever.co/pointclickcare) | [Canada- Jr Software Engineer (SRE)](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) | Entry-level | Remote or Mississauga +1 |  | 3mo |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8157838) | 🎓 New grad | Toronto +1 |  | 3mo |
 | [LAPORTE L.E.I.](https://job-boards.greenhouse.io/englishcanada) | [Junior Refrigeration Engineer/EIT](https://job-boards.greenhouse.io/englishcanada/jobs/5396389008) | Entry-level | Canada +11 |  | 4mo |

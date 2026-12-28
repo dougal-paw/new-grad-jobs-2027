@@ -1,4 +1,4 @@
-# 🇬🇧 United Kingdom: 284 open new-grad, entry-level and junior roles
+# 🇬🇧 United Kingdom: 283 open new-grad, entry-level and junior roles
 
 Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 
@@ -12,6 +12,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [farfetch](https://jobs.lever.co/farfetch) | [Junior Display & Paid Social Specialist](https://jobs.lever.co/farfetch/74a32e02-416c-4b4d-a74f-a6d92c636730) | Entry-level | UK London, United Kingdom +1 |  | 🆕 6d |
 | [ClearScore Technology Limited](https://job-boards.greenhouse.io/clearscoretechnologylimited) | [Backend Engineer (Junior-Mid Level)](https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/5086863101) | Entry-level | London, England, United Kingdom |  | 🆕 6d |
 | [mulberry](https://jobs.lever.co/mulberry) | [Junior Merchandiser](https://jobs.lever.co/mulberry/36f78411-7b83-4b63-9824-bc8a38c31785) | Entry-level | Kensington Office, London +1 |  | 🆕 7d |
+| [Reachdesk Ltd](https://job-boards.greenhouse.io/reachdesk) | [Junior Business Systems Engineer](https://job-boards.eu.greenhouse.io/reachdesk/jobs/5084855101) | Entry-level | London, England, United Kingdom |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation and Characterization Engineer](https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
 | [cirrus](https://jobs.eu.lever.co/cirrus) | [Graduate Validation Engineer](https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f) | 🎓 New grad | Edinburgh, Scotland +1 |  | 10d |
 | [audinate](https://jobs.lever.co/audinate) | [Junior Test Engineer](https://jobs.lever.co/audinate/f608b45d-6e05-477d-9f83-46be2d666b1e) | Entry-level | Sydney, New South Wales +1 |  | 11d |
@@ -73,14 +74,15 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [BakerHicks](https://job-boards.greenhouse.io/bakerhicks) | [2027 Graduate - Geotechnical Engineer](https://job-boards.eu.greenhouse.io/bakerhicks/jobs/5047348101) | 🎓 New grad | London |  | 34d |
 | [Lorikeet](https://jobs.ashbyhq.com/lorikeet) | [Junior Account Executive (EMEA)](https://jobs.ashbyhq.com/Lorikeet/d5284f89-20f1-4f61-b3fd-2ec77900a8f0) | Entry-level | London, UK +1 | ❌ No | 35d |
 | [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Click Z - Graduate Content & Audience Strategist](https://job-boards.greenhouse.io/fosphamarketing/jobs/8411417) | 🎓 New grad | London, UK +1 |  | 35d |
-| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Fospha - Click Z Graduate Content and Audience Strategist](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409) | 🎓 New grad | London, UK +1 |  | 35d |
+| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Fospha - Click Z Graduate Content and Audience Strategist](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409) | 🎓 New grad | London, UK |  | 35d |
 | [Veramed](https://job-boards.greenhouse.io/veramed) | [Programmer I - Graduate Entry](https://veramed.com/job-detail?gh_jid=5033556101) | 🎓 New grad | Manchester; Swansea; Twickenham; United Kingd +1 |  | 38d |
 | [Aptura](https://jobs.ashbyhq.com/aptura) | [Junior Investment Banker (Fixed Term Contract)](https://jobs.ashbyhq.com/aptura/a2f471aa-cc6d-4fb6-a267-9ad8b8545ad9) | Entry-level | London +1 |  | 38d |
 | [Allego](https://job-boards.greenhouse.io/allego) | [Junior Support Engineer](https://job-boards.greenhouse.io/allego/jobs/4516796009) | Entry-level | Newcastle, UK - Remote +1 |  | 38d |
+| [Capital on Tap](https://job-boards.greenhouse.io/capitalontap) | [Junior Business Development Manager](https://job-boards.greenhouse.io/capitalontap/jobs/8923213002) | Entry-level | Brighton +1 |  | 39d |
 | [Taptap Send](https://jobs.ashbyhq.com/TaptapSend) | [Graduate Tax Analyst](https://jobs.ashbyhq.com/TaptapSend/122d33f9-34e8-443a-af6c-2603f7fbfce8) | 🎓 New grad | London +2 |  | 42d |
 | [FGS Global](https://job-boards.greenhouse.io/fgsglobal) | [2027 Graduate Programme - United Kingdom](https://job-boards.greenhouse.io/fgsglobal/jobs/5263082007) | 🎓 New grad | London +1 |  | 42d |
 | [Datavant](https://job-boards.greenhouse.io/datavant2) | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5473652008) | Entry-level | Birmingham, AL +1 | ❌ No | 42d |
-| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [BC Graduate - Fospha](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233) | 🎓 New grad | London, United Kingdom +1 |  | 45d |
+| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [BC Graduate - Fospha](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233) | 🎓 New grad | London, United Kingdom |  | 45d |
 | [Blockchain.com](https://job-boards.greenhouse.io/blockchain) | [Early Careers Program 2027 🚀](https://job-boards.greenhouse.io/blockchain/jobs/8379726) | 🎓 New grad | London +1 |  | 47d |
 | [bisnow](https://jobs.lever.co/bisnow) | [Entry Level Business Development Representative](https://jobs.lever.co/bisnow/d81e17e1-197c-42ef-b38b-3a38d16abba4) | Entry-level | London +1 |  | 47d |
 | [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Graduate Partnership Executive](https://job-boards.greenhouse.io/fosphamarketing/jobs/8356144) | 🎓 New grad | London, UK +1 |  | 52d |
@@ -96,7 +98,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [prima](https://jobs.eu.lever.co/prima) | [Junior Bodily Injury Claims Handler](https://jobs.eu.lever.co/prima/8be2fabb-fcc1-4039-85dc-a6836189b30b) | Entry-level | Manchester +1 |  | 2mo |
 | [palantir](https://jobs.lever.co/palantir) | [Software Engineer, New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) | 🎓 New grad | London, United Kingdom +1 |  | 2mo |
 | [Options Technology](https://jobs.ashbyhq.com/options-it) | [Options Graduate & Placement Programme](https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75) | 🎓 New grad | Belfast, Northern Ireland +1 |  | 2mo |
-| [Graviton Research Capital LLP](https://job-boards.greenhouse.io/gravitonresearchcapital) | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | 🎓 New grad | Amsterdam, North Holland, Netherlands; London +4 |  | 2mo |
 | [G-P](https://job-boards.greenhouse.io/globalizationpartners) | [AI Engineer I](https://job-boards.greenhouse.io/globalizationpartners/jobs/8034413003) | Entry-level | United Kingdom (Remote-First) +1 |  | 2mo |
 | [G-P](https://job-boards.greenhouse.io/globalizationpartners) | [AI Engineer I](https://job-boards.greenhouse.io/globalizationpartners/jobs/8034410003) | Entry-level | Ireland (Remote-First) +1 |  | 2mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Entry-Level Clinical Data Technology Consulting](https://jobs.lever.co/veeva/2f54dda8-9a78-4bfe-89b5-a93a9500db1c) | Entry-level | United Kingdom - London +1 |  | 2mo |
@@ -129,9 +130,9 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [BAYADA Home Health Care](https://job-boards.greenhouse.io/bayada) | [Nurse Residency- New Grad RN](https://jobs.bayada.com/en/jobs?gh_jid=8814334002) | 🎓 New grad | Manchester, NH 03101 +2 |  | 3mo |
 | [Charles River Associates](https://job-boards.greenhouse.io/charlesriverassociates) | [[2027 Bachelor's graduates] Analyst (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186465) | 🎓 New grad | London, United Kingdom |  | 3mo |
 | [Charles River Associates](https://job-boards.greenhouse.io/charlesriverassociates) | [[2027 Master's graduates] Consulting Associate (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186469) | 🎓 New grad | London, United Kingdom |  | 3mo |
-| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Graduate - Babyzone](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8172857) | 🎓 New grad | London, United Kingdom +1 |  | 3mo |
+| [Blenheim Chalcot](https://job-boards.greenhouse.io/blenheimchalcot) | [Graduate - Babyzone](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8172857) | 🎓 New grad | London, United Kingdom |  | 3mo |
 | [Synack](https://job-boards.greenhouse.io/synack) | [Graduate Software Engineer](https://job-boards.greenhouse.io/synack/jobs/8165010) | 🎓 New grad | Remote in the UK +1 |  | 3mo |
-| [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Junior Electronic Trading Support Engineer](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7900186) | Entry-level | Austin, TX, United States; Chicago, Illinois, |  | 3mo |
+| [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Junior Electronic Trading Support Engineer](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7900186) | Entry-level | Austin, TX, United States; Chicago, Illinois, +5 |  | 3mo |
 | [palantir](https://jobs.lever.co/palantir) | [Forward Deployed Infrastructure Engineer, New Grad - UK Government](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) | 🎓 New grad | London, United Kingdom +1 |  | 3mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Consultant - Entry-Level Technology Consulting](https://jobs.lever.co/veeva/61675973-32f5-45c8-a971-197b1e5d4d36) | Entry-level | United Kingdom - London +1 |  | 4mo |
 | [invinity](https://jobs.lever.co/invinity) | [Technical Support Engineer ( Graduate Level)](https://jobs.lever.co/invinity/57248770-cd29-426c-a7a8-02fad6d8199b) | 🎓 New grad | Unit 1, Easter Inch Industrial Estate, Bathga +2 |  | 4mo |
@@ -154,6 +155,7 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [LAPORTE L.E.I.](https://job-boards.greenhouse.io/englishcanada) | [Junior Refrigeration Engineer/EIT](https://job-boards.greenhouse.io/englishcanada/jobs/5396389008) | Entry-level | Canada +11 |  | 4mo |
 | [Langan Engineering & Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc) | [Graduate Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4363191009) | 🎓 New grad | London, England, United Kingdom |  | 4mo |
 | [ExtraHop](https://job-boards.greenhouse.io/extrahopnetworks) | [Support Engineer I \| UK](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6130301004) | Entry-level | Remote \| United Kingdom +1 |  | 5mo |
+| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Support Analyst I - Level 3 Support](https://job-boards.greenhouse.io/anaplan/jobs/8632408002) | Entry-level | Sydney, Australia +1 |  | 5mo |
 | [Australian Energy Market Operator](https://job-boards.greenhouse.io/australianenergymarketoperator) | [Expression of Interest - 2027/28 AEMO Graduate Program](https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4314083009) | 🎓 New grad | Adelaide, South Australia, Australia; Brisban |  | 5mo |
 | [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Algorithm Developer (Quant Research & Trading) – 2027 Grads](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | 🎓 New grad | Singapore +2 |  | 5mo |
 | [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) | [Software Engineer (C++ or Python) – 2027 Grads](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122) | 🎓 New grad | Austin, TX, United States; Chicago, Illinois, +3 |  | 5mo |
@@ -166,7 +168,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Langan Engineering & Environmental Services](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc) | [Graduate Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301321009) | 🎓 New grad | London, England, United Kingdom |  | 5mo |
 | [prima](https://jobs.eu.lever.co/prima) | [Math, Physics & Engineering Graduates](https://jobs.eu.lever.co/prima/7235919b-0049-4a96-8b1f-8c3650a1c823) | 🎓 New grad | London +1 |  | 6mo |
 | [Kinship](https://jobs.ashbyhq.com/kinship) | [Junior Product Specialist, Revit](https://jobs.ashbyhq.com/kinship/798ddd9a-af56-494d-ac4c-57dfcd068e1c) | Entry-level | London +1 |  | 6mo |
-| [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Sales Development Representative - Canada (Remote)](https://job-boards.greenhouse.io/canonical/jobs/7981854) | 🎓 New grad | Home Based - Americas +3 |  | 6mo |
 | [Teya](https://jobs.ashbyhq.com/teya) | [Junior Product Manager](https://jobs.ashbyhq.com/teya/8c30ba77-d8ca-4cc8-9fb0-0f0bd68d7d47) | Entry-level | London +1 |  | 7mo |
 | [Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights) | [Graduate events management at CFO insights](https://job-boards.greenhouse.io/privateequityinsights/jobs/7710925003) | 🎓 New grad | London, United Kingdom +1 |  | 8mo |
 | [Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights) | [Graduate events management at HRtechX](https://job-boards.greenhouse.io/privateequityinsights/jobs/7710927003) | 🎓 New grad | London, United Kingdom +1 |  | 8mo |
@@ -176,7 +177,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights) | [Graduate events management at United Media](https://job-boards.greenhouse.io/privateequityinsights/jobs/7710937003) | 🎓 New grad | London, United Kingdom +1 |  | 8mo |
 | [Xapien](https://jobs.ashbyhq.com/xapien) | [Graduate Applied Research Engineer](https://jobs.ashbyhq.com/xapien/e26295dd-2401-4497-af02-ea30c173f0eb) | 🎓 New grad | Xapien London +1 |  | 9mo |
 | [veeva](https://jobs.lever.co/veeva) | [Associate Technical Consultant - Entry-Level Consulting](https://jobs.lever.co/veeva/eed4b1a3-13ae-4cf4-9bd9-5bc6a0d214a6) | Entry-level | United Kingdom - London +1 |  | 9mo |
-| [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Sales Development Representative (UK)](https://job-boards.greenhouse.io/canonical/jobs/7661586) | 🎓 New grad | Office Based - London, UK +4 |  | 10mo |
 | [LinkedIn Job Wrapping](https://job-boards.greenhouse.io/artefactlinkedin) | [Junior AI Engineer](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8421834002) | Entry-level | 17th Floor, 5 Aldermanbury Square, London, EC |  | 10mo |
 | [Meticulous](https://jobs.ashbyhq.com/meticulous) | [Forward Deployed Engineer (Recent Grad / less than 3 YoE)](https://jobs.ashbyhq.com/meticulous/e6d1e0ab-8a28-49ee-94ed-d232886cd7d5) | 🎓 New grad | London +1 |  | 11mo |
 | [mytos](https://jobs.lever.co/mytos) | [Junior Mechanical Engineer](https://jobs.lever.co/mytos/9cf46861-0c6b-44d7-b089-820aff6a8819) | Entry-level | London +1 |  | 14mo |
@@ -209,7 +209,6 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [MBA Graduate](https://job-boards.greenhouse.io/hrtechx/jobs/6500335003) | 🎓 New grad | London, United Kingdom +1 |  | 22mo |
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [Venture Development Manager (MBA Graduate)](https://job-boards.greenhouse.io/hrtechx/jobs/6500325003) | 🎓 New grad | London, United Kingdom +1 |  | 22mo |
 | [tsmg](https://jobs.lever.co/tsmg) | [Junior Project Coordinator](https://jobs.lever.co/tsmg/1f6e80f2-aa6a-4db9-894a-39d9db62dd18) | Entry-level | London +1 |  | 26mo |
-| [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Sales Development Representative](https://job-boards.greenhouse.io/canonical/jobs/5915299) | 🎓 New grad | Home based - Worldwide +4 |  | 31mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Management Graduate Program at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5918328003) | 🎓 New grad | London, United Kingdom +1 |  | 34mo |
 | [SetSales](https://job-boards.greenhouse.io/setsales) | [Management Graduate Program at SetSales](https://job-boards.greenhouse.io/setsales/jobs/5918326003) | 🎓 New grad | London, United Kingdom +1 |  | 34mo |
 | [Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights) | [Management Graduate Program at Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights/jobs/5918322003) | 🎓 New grad | London, United Kingdom +1 |  | 34mo |
@@ -265,8 +264,8 @@ Updated 2026-12-28. Newest first. [Back to all regions](../README.md)
 | [HRtechX](https://job-boards.greenhouse.io/hrtechx) | [B2B Marketing Graduate at HRtechX](https://job-boards.greenhouse.io/hrtechx/jobs/5478514003) | 🎓 New grad | London, United Kingdom +1 |  | 48mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Associate - Content at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417317003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Associate Program at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417424003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
-| [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Conference Manager at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417461003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
-| [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Conference Production Executive at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417496003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
+| [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Conference Manager at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417461003) | 🎓 New grad | London, United Kingdom |  | 49mo |
+| [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Conference Production Executive at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417496003) | 🎓 New grad | London, United Kingdom |  | 49mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Management Associate at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417521003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
 | [United Media](https://job-boards.greenhouse.io/unitedmedia) | [Graduate Scheme at United Media](https://job-boards.greenhouse.io/unitedmedia/jobs/5417537003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
 | [SetSales](https://job-boards.greenhouse.io/setsales) | [Graduate Associate - Content at SetSales](https://job-boards.greenhouse.io/setsales/jobs/5417314003) | 🎓 New grad | London, United Kingdom +1 |  | 49mo |
