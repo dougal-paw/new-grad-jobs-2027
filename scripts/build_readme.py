@@ -50,6 +50,8 @@ Every open **new-grad, graduate-programme, entry-level and junior** role on **{m
 - **Visa sponsorship column** (rare in other trackers): ✅ when the post says it sponsors visas ({yes:,} roles), ❌ when it says it doesn't, blank when the post doesn't say. Read from the post text by rules, not guessed; always check with the employer.
 - Updated {meta['generatedAt'][:16].replace('T', ' ')} UTC. Data: [jobs.csv](jobs.csv) / [jobs.json](jobs.json) (CC BY 4.0).
 
+**Browse by field** (software, data/AI, quant, hardware, product, finance, business) on the web: [dougalpaw.com/new-grad-jobs](https://dougalpaw.com/new-grad-jobs/), including [entry-level jobs with visa sponsorship](https://dougalpaw.com/new-grad-jobs/visa-sponsorship/).
+
 **Jump to:** [🎓 New grad & graduate programmes](#new-grad) ({len(grads):,}) · {" · ".join(f"[{t}](#{r}) ({len(by[r]):,})" for r, t in REGIONS)}
 
 <a id="new-grad"></a>
